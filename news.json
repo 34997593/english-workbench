@@ -1,7 +1,96 @@
 {
-  "updated": "2026-11-28T04:21:02Z",
+  "updated": "2026-11-29T03:20:46Z",
   "count": 60,
   "articles": [
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+      "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+      "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
+      "paragraphs": [
+        "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+      "paragraphs": [
+        "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+      "paragraphs": [
+        "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+        "(Image credit: U.S. Environmental Protection Ag)"
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+      "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+      "paragraphs": [
+        "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+      "title": "Perspective: A hero's name lives on",
+      "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins.",
+      "paragraphs": [
+        "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller, begins."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
+      "paragraphs": [
+        "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
+      "title": "New wave of Democratic attorneys general may reshape the justice system",
+      "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
+      "paragraphs": [
+        "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S."
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
+      "title": "Sudan's lost generation: War is stealing the childhood of millions",
+      "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
+      "paragraphs": [
+        "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom."
+      ],
+      "date": "2026-11-27",
+      "real": true
+    },
     {
       "source": "NPR",
       "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
@@ -25,98 +114,86 @@
       "real": true
     },
     {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday",
-      "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-      "summary": "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/29/australias-labor-suffers-landslide-defeat-in-victoria-state-election?traffic_source=rss",
+      "title": "Australia’s Labor suffers landslide defeat in Victoria state election",
+      "summary": "",
       "paragraphs": [
-        "A storm battered much of the country on Thursday, knocking out power to thousands of homes and disrupting travel. Today, Black Friday shopping deals kick off, and on Saturday New York City will hold the postponed Macy's Thanksgiving Day Parade."
+        ""
       ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
-      "title": "Can luxury save Macy's?",
-      "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
-      "paragraphs": [
-        "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination."
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "summary": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
-      "paragraphs": [
-        "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process."
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6042445/screen-free-tweens-try-their-hand-at-dungeons-dragons",
-      "title": "Screen-free tweens try their hand at Dungeons & Dragons",
-      "summary": "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s.",
-      "paragraphs": [
-        "Some parents, fed up with screens, have found an analog oasis in the role-playing game invented in the 1970s."
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
-      "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
-      "summary": "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
-      "paragraphs": [
-        "Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
-        "(Image credit: Raquel Alvarez Tabernero/iStockphoto)"
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6047116/morning-news-brief",
-      "title": "Morning news brief",
-      "summary": "Thanksgiving storm pummels the East Coast, Americans expected to spend record amount on Black Friday, Israeli rival factions consider deals in race to form a new government.",
-      "paragraphs": [
-        "Thanksgiving storm pummels the East Coast, Americans expected to spend record amount on Black Friday, Israeli rival factions consider deals in race to form a new government."
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6043796/new-balloons-will-fly-in-the-postponed-100th-macys-thanksgiving-day-parade",
-      "title": "New balloons will fly in the postponed 100th Macy's Thanksgiving Day Parade",
-      "summary": "Some new balloons are set to fly in the weather-delayed Macy's Thanksgiving Day Parade.",
-      "paragraphs": [
-        "Some new balloons are set to fly in the weather-delayed Macy's Thanksgiving Day Parade."
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055519/eagles-stun-cowboys",
-      "title": "Eagles rally to stun Cowboys coming back from 21 points behind",
-      "summary": "Eagles QB Joe Milton threw two long touchdowns against the quarterback's former team, the Dallas Cowboys, for the the start of quite a comeback, after being down 31-10 early in the third quarter.",
-      "paragraphs": [
-        "Eagles QB Joe Milton threw two long touchdowns against the quarterback's former team, the Dallas Cowboys, for the the start of quite a comeback, after being down 31-10 early in the third quarter."
-      ],
-      "date": "2026-11-27",
+      "date": "2026-11-29",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss",
-      "title": "The split-second teamwork behind an F1 pit stop",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+      "title": "Police officer set on fire during Albania protests",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/electric-scooter-interrupts-polish-football-match?traffic_source=rss",
+      "title": "Electric scooter interrupts Polish football match",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women?traffic_source=rss",
+      "title": "Men in Vienna rally against violence towards women",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+      "title": "Can the US regain influence in the Sahel?",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+      "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
       "summary": "",
       "paragraphs": [
         ""
@@ -126,8 +203,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-      "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+      "title": "Miraculous rescue of boy from borehole in Indonesia",
       "summary": "",
       "paragraphs": [
         ""
@@ -137,8 +214,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss",
-      "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "title": "Neo-Nazi organisation marches through Sweden’s capital",
       "summary": "",
       "paragraphs": [
         ""
@@ -148,8 +225,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss",
-      "title": "Bulgarians demand action by French after Marseille match violence",
+      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
       "summary": "",
       "paragraphs": [
         ""
@@ -159,8 +236,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss",
-      "title": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
       "summary": "",
       "paragraphs": [
         ""
@@ -170,8 +247,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss",
-      "title": "Taiwan votes in local elections to choose mayors, other leaders",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
       "summary": "",
       "paragraphs": [
         ""
@@ -181,8 +258,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss",
-      "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
+      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
       "summary": "",
       "paragraphs": [
         ""
@@ -192,8 +269,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss",
-      "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
       "summary": "",
       "paragraphs": [
         ""
@@ -203,8 +280,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban?traffic_source=rss",
-      "title": "Francesca Albanese seeks apology from Costa Rica after entry ban",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "title": "Afghan school rocked by deadly blast",
       "summary": "",
       "paragraphs": [
         ""
@@ -214,8 +291,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss",
-      "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
       "summary": "",
       "paragraphs": [
         ""
@@ -225,167 +302,90 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss",
-      "title": "At least eight found dead on migrant boat off Spain’s Canary Islands",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-      "title": "US disables ship attempting to breach Iran blockade",
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-      "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-      "title": "US military says it disabled merchant ship trying to breach Iran blockade",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-      "title": "‘Activists of rhythm’: Fighting Spain’s far-right through art",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
-      "title": "Why are families going hungry in northern Yemen even where food is on sale?",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss",
-      "title": "Venezuela to repeal law that bans opposition figures from office",
+      "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss",
-      "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-      "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss",
-      "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/un-gaza-rapporteur-francesca-albanese-denied-entry-into-costa-rica?traffic_source=rss",
-      "title": "UN Gaza rapporteur Francesca Albanese denied entry into Costa Rica",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/27/is-iraq-facing-renewed-instability?traffic_source=rss",
-      "title": "Is Iraq facing renewed instability?",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss",
-      "title": "Israel kills four in Gaza as Hamas chief al-Hayya’s son survives strike",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers?traffic_source=rss",
-      "title": "Mexico files complaint with US over DEA tip line on alleged drug dealers",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
@@ -445,6 +445,50 @@
     },
     {
       "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "summary": "<p>Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain</p><p>Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.</p",
+      "paragraphs": [
+        "<p>Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain</p><p>Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.</p><p>The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region\">Continue reading...</a>"
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "summary": "<p>Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’</p><p>Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.</p><p>",
+      "paragraphs": [
+        "<p>Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’</p><p>Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.</p><p>Albanese, an Italian national, went to Costa Rica to receive an honorary doctorate from the University of Costa Rica. She was stopped at the airport in San José on Thursday and not allowed to enter the country, and was only transferred to a hotel on Saturday, shortly before her departure for Mexico.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories\">Continue reading...</a>"
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "summary": "<p>As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options</p><p>The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season s",
+      "paragraphs": [
+        "<p>As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options</p><p>The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare.</p><p>Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it’s too dry,” Molina, 30, said. “We’re hoping it will rain soon, or else we’ll have to make do with whatever my husband sends us.” She is thin and her daughter weighs only 19lb (8.5kg), more typical for a nine-month-old.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown\">Continue reading...</a>"
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+      "title": "Argentina fails to block oil drilling off Falkland Islands",
+      "summary": "<p>UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling</p><p>The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the ",
+      "paragraphs": [
+        "<p>UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling</p><p>The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory.</p><p>An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal\">Continue reading...</a>"
+      ],
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
       "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
       "summary": "<p>Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’</p><p>A <a href=\"https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7531\">petition</a> signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US am",
@@ -456,46 +500,13 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-      "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-      "summary": "<p>Closely watched decision exposes tensions between minority rights and the power of government to override those rights</p><p>Canada’s top court has largely upheld a <a href=\"https://www.theguardian.com/world/2019/nov/07/quebec-law-banning-religious-symbols-derails-womens-careers\">controversial se",
+      "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "summary": "<p>DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing</p><p>Taiwan’s ruling party secured its best result in a decade in Saturday’s <a href=\"https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections\">local ele",
       "paragraphs": [
-        "<p>Closely watched decision exposes tensions between minority rights and the power of government to override those rights</p><p>Canada’s top court has largely upheld a <a href=\"https://www.theguardian.com/world/2019/nov/07/quebec-law-banning-religious-symbols-derails-womens-careers\">controversial secularism law</a> in the province of Quebec barring public sector workers from wearing conspicuous religious symbols, in a closely watched decision that exposes the tensions between minority rights and the power of government to override those rights.</p><p>In a 6-1 ruling <a href=\"https://www.scc-csc.ca/judgments-jugements/cb/2026/41231/\">released on Friday morning</a>, the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated charter rights.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols\">Continue reading...</a>"
+        "<p>DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing</p><p>Taiwan’s ruling party secured its best result in a decade in Saturday’s <a href=\"https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections\">local elections</a>, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.</p><p>The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket",
-      "title": "All hostages rescued after Colombian security forces storm supermarket, police say",
-      "summary": "<p>Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends</p><p>Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the hostages were freed and one man polic",
-      "paragraphs": [
-        "<p>Unclear if ‘hostage-taker’ who was killed may have been a hostage as daylong siege in Cartagena shopping centre ends</p><p>Colombian police have stormed a supermarket in one of the country’s most popular tourist cities, ending a daylong siege in which all the hostages were freed and one man police described as a<strong> </strong>hostage-taker was killed.</p><p>Abelardo de la Espriella, the far-right president, travelled to the Caribbean port city of Cartagena to follow the final hours of negotiations and the tactical assault, in which special forces officers broke through blocked entrances and detonated stun grenades.</p> <a href=\"https://www.theguardian.com/world/2026/nov/25/hostages-freed-colombia-security-forces-storm-cartagena-supermarket\">Continue reading...</a>"
-      ],
-      "date": "2026-11-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/25/lululemon-founder-comments-canada-womens-leadership-conference",
-      "title": "Lululemon founder stuns Canadian women’s leadership conference with sexist comments",
-      "summary": "<p>Chip Wilson said men importing brides from Thailand was due to women waiting too long to have children</p><p>The controversial founder of Lululemon suggested women in <a href=\"https://www.theguardian.com/world/canada\">Canada</a> are having too few children and this could lead some men to bring in",
-      "paragraphs": [
-        "<p>Chip Wilson said men importing brides from Thailand was due to women waiting too long to have children</p><p>The controversial founder of Lululemon suggested women in <a href=\"https://www.theguardian.com/world/canada\">Canada</a> are having too few children and this could lead some men to bring in brides from <a href=\"https://www.theguardian.com/world/thailand\">Thailand</a>, in remarks that stunned audience members at a women’s leadership conference.</p><p>Chip Wilson, who built the Vancouver yoga-wear startup into a global athleisure empire, was a featured speaker at the Leadership Forum in Calgary earlier this week, an event organized by Axis Connects to advance women in leadership. The organization says it aims to create space for “candid conversations about the barriers women face both in business and society”.</p> <a href=\"https://www.theguardian.com/world/2026/nov/25/lululemon-founder-comments-canada-womens-leadership-conference\">Continue reading...</a>"
-      ],
-      "date": "2026-11-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket",
-      "title": "Colombia’s president arrives at scene of supermarket hostage siege in tourist city",
-      "summary": "<p>Abelardo de la Espriella to take control of operation trying to free at least 20 hostages</p><p>Colombia’s president has arrived at the scene of an hours-long standoff between security services and gunmen holding at least 20 people hostage inside a supermarket in Cartagena, a popular tourist city",
-      "paragraphs": [
-        "<p>Abelardo de la Espriella to take control of operation trying to free at least 20 hostages</p><p>Colombia’s president has arrived at the scene of an hours-long standoff between security services and gunmen holding at least 20 people hostage inside a supermarket in Cartagena, a popular tourist city.</p><p>Abelardo de la Espriella’s motorcade arrived in Cartagena on Tuesday night, Agence France-Presse reported, where he will ostensibly take control of an operation involving scores of officers, the navy and special forces.</p> <a href=\"https://www.theguardian.com/world/2026/nov/24/cartagena-colombia-hostages-supermarket\">Continue reading...</a>"
-      ],
-      "date": "2026-11-25",
+      "date": "2026-11-29",
       "real": true
     },
     {
@@ -544,123 +555,112 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space",
-      "title": "China sends first foreign astronaut to ISS rival as it globalises space operations",
-      "summary": "<p>Muhammad Zeeshan Ali – the first Pakistani to reach orbit – greeted with Chinese ‘space handshake’ at Tiangong station</p><p>China has flown the first foreign astronaut to its Tiangong space station, starting what it says will be the globalisation of its space operations as the US-led Internation",
+      "link": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+      "title": "Victorian election 2026 live results: Greens leader says election result is ‘a fundamental reshaping of politics’; Socialists hail funding win",
+      "summary": "<ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://",
       "paragraphs": [
-        "<p>Muhammad Zeeshan Ali – the first Pakistani to reach orbit – greeted with Chinese ‘space handshake’ at Tiangong station</p><p>China has flown the first foreign astronaut to its Tiangong space station, starting what it says will be the globalisation of its space operations as the US-led International Space Station (ISS) enters its final years of operation.</p><p>Floating through a hatch to enter Tiangong, Pakistan’s Muhammad Zeeshan Ali grinned broadly as he was embraced by the onboard crew in what China’s space agency called the country’s first foreign “space handshake”.</p> <a href=\"https://www.theguardian.com/science/2026/nov/25/china-sends-first-pakistani-astronaut-into-space\">Continue reading...</a>"
+        "<ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb\">Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/gallery/2026/nov/28/victoria-state-election-day-in-pictures\">Election winners and losers – in pictures</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Ellen Sandell,</strong> the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition.</p><p>“We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC. “And, you know, potentially we could end up even being the opposition here in Victoria. And that’s because people really I think they really connected with our message of that politics should work for people, not just big profit and care and compassion over cruelty.”</p><p>Whether the Greens are the official opposition or not, we will be the real progressive alternative and opposition that Victorians deserve … The Greens are the ones who will be the real progressive opposition here in Victoria.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb\">Continue reading...</a>"
       ],
-      "date": "2026-11-25",
+      "date": "2026-11-29",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-      "title": "Victorian election 2026 live: voters head to the polls as Coalition seeks to topple Labor – latest news",
-      "summary": "<p>Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-poll",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing",
+      "title": "Greens could become Victoria’s official opposition, leader says, as party doubles its numbers",
+      "summary": "<p>Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winnin",
       "paragraphs": [
-        "<p>Follow live updates today and results tonight as Labor’s Ben Carroll and Liberal leader Jess Wilson seek victory in Victoria’s state election</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">Confused about who to vote for? Check the parties’ key promises and policies</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Federal politicians largely absent from state election</strong></p><p>Just following on from the last post, it is notable that the prime minister, <strong>Anthony Albanese</strong>, did not do a press conference with the state premier, <strong>Ben Carroll</strong>, during the campaign, and the federal Liberal leader, <strong>Angus Taylor</strong>, did just one press conference with his state counterpart, <strong>Jess Wilson</strong>, during the campaign.</p><p>I give a shoutout to all those Labor party workers who are handing out how-to-votes, the candidates who are working their guts out, but they know that it’s going to be very, very tough.</p><p>And we know that this election campaign has been dominated by really the sorts of issues that you get when a government’s been in for more than 10 years.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Continue reading...</a>"
+        "<p>Combined statewide vote of Greens and Victorian Socialists currently slightly higher than Labor and just below One Nation</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb\">Victorian election 2026 live results: Liberals celebrate historic victory</a></p></li></ul><p>The leader of the Victorian Greens says her party could become the official opposition tasked with holding the Coalition accountable as it seeks to <a href=\"https://www.theguardian.com/australia-news/2026/nov/26/victoria-elections-2026-jess-wilson-coalition-government\">transform the state within 100 days.</a></p><p>The Greens have secured a 15% swing towards it and could claim as many as eight seats in Melbourne after Victorians abandoned the Labor party, which has secured <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">its worst primary vote in more than a century</a>.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing\">Continue reading...</a>"
+      ],
+      "date": "2026-11-29",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb",
+      "title": "Bondi hero Ahmed al-Ahmed awarded highest civilian bravery honour",
+      "summary": "<p>Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a",
+      "paragraphs": [
+        "<p>Posthumous awards were also given to Boris and Sofia Gurman and Reuven Morrison, who died while intervening in the attack</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The hero who disarmed one of the Bondi beach gunmen has become just the sixth recipient of Australia’s highest civilian bravery honour.</p><p>Ahmed al-Ahmed – who tackled one of the two gunmen allegedly responsible for the December 2025 attack and seized his weapon – has been awarded the Cross of Valour by the governor general, Sam Mostyn.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/29/bondi-hero-ahmed-al-ahmed-civilian-bravery-award-ntwnfb\">Continue reading...</a>"
       ],
       "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-      "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-      "summary": "<p>Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">fre",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+      "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
+      "summary": "<p>Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victo",
       "paragraphs": [
-        "<p>Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The final weekend of Australia’s wettest spring on record for an El Niño year is delivering a deluge of storms and heavy rain.</p><p>Severe weather and flood watch warnings are in place across the eastern states as a weather band moves from central Queensland through New South Wales to Victoria and Tasmania.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria\">Continue reading...</a>"
+        "<p>Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li></ul><p>It is difficult to overstate how far the Victorian Coalition has come.</p><p>In the days after Christmas 2024, Brad Battin toppled John Pesutto as Liberal leader after a court found the Hawthorn MP defamed his colleague. A million-dollar loan by the party to Pesutto to help cover his legal costs also ended up in court. Battin lasted less than a year before his leadership also came undone and he was replaced by <a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/oct/31/who-is-jess-wilson-mp-victoria-election-2026-liberal-leader-profile-interview-ntwnfb\">Jess Wilson</a> in November 2025.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb\">Continue reading...</a>"
       ],
       "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
-      "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
-      "summary": "<p>Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-war",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+      "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+      "summary": "<p>Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria",
       "paragraphs": [
-        "<p>Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live: Victorian election 2026 – latest news</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">Confused about who to vote for? Check the parties’ key promises and policies</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Experts have warned the Victorian Liberals’ plan to lease Melbourne’s sewage treatment plants is a “smoke and mirrors” way to pay off debt that risks compromising the state’s water resources and crucial wetlands for nearly a century.</p><p>On Thursday – two days out from the election – the opposition leader, Jess Wilson, announced <a href=\"https://www.theguardian.com/australia-news/2026/nov/26/liberal-nationals-victoria-election-policy-costings-revealed-sewage-land-energy\">plans for a 90-year lease of the Eastern and Western treatment plants</a>, which process the vast majority of the city’s sewage and are run by Melbourne Water.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands\">Continue reading...</a>"
+        "<p>Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb\">Victorian election 2026 live results: Liberals celebrate historic victory</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Victorian Labor has suffered a historic defeat, ending 12 years of government, with the Coalition winning a majority and the Greens securing a record number of seats.</p><p>One Nation was on course to win more than 20% of the primary vote, but struggled to pick up lower house seats on a night when huge swings and three- or even four-party contests in many electorates made preference flows difficult to calculate.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/vic-election-labor-faces-electoral-wipeout-as-voters-turn-to-liberals-and-one-nation-ntwnfb",
-      "title": "Labor faces prospect of electoral wipeout in Victoria as voters turn to Liberals and One Nation",
-      "summary": "<p>Former ALP strategist says Ben Carroll government at risk of losing more than 30 seats in Saturday’s election, to fall behind Pauline Hanson’s party</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-",
-      "paragraphs": [
-        "<p>Former ALP strategist says Ben Carroll government at risk of losing more than 30 seats in Saturday’s election, to fall behind Pauline Hanson’s party</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live: Victorian election 2026 – latest news</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">Confused about who to vote for? Check the parties’ key promises and policies</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Victorian Labor government is facing an electoral wipeout after 12 years in office as the state heads to the polls on Saturday.</p><p>Polling during the campaign has consistently pointed to a Coalition victory. The final Newspoll, released on Thursday, showed the Coalition 15 points ahead on a two-party-preferred basis.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/vic-election-labor-faces-electoral-wipeout-as-voters-turn-to-liberals-and-one-nation-ntwnfb\">Continue reading...</a>"
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/nsw-labor-is-trampling-over-party-principles-with-preselections-by-captains-call-members-say",
-      "title": "NSW Labor is ‘trampling over party principles’ with preselections by captain’s call, members say",
-      "summary": "<p><strong>Exclusive: </strong>Ryde councillor Penny Pedersen was asked by Labor head office not to nominate for Lane Cove in March state election</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7j",
-      "paragraphs": [
-        "<p><strong>Exclusive: </strong>Ryde councillor Penny Pedersen was asked by Labor head office not to nominate for Lane Cove in March state election</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Labor’s New South Wales leadership has been accused of alienating members and undermining the democratic process, after multiple state election candidates were preselected by “captain’s call” instead of the rank and file.</p><p>The premier, Chris Minns, announced on Friday that commercial litigator Jade Tyrrell will be Labor’s candidate for the marginal Liberal-held seat of Lane Cove at March’s state election.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/nsw-labor-is-trampling-over-party-principles-with-preselections-by-captains-call-members-say\">Continue reading...</a>"
-      ],
-      "date": "2026-11-27",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance",
-      "title": "Police suspect criminals robbed fans at Manchester gig disrupted by ‘unknown substance’",
-      "summary": "<p>Police are working with agencies across Europe after similar incidents occurred at two other Don Toliver concerts</p><p>A group of organised criminals are believed to have carried out robberies during <a href=\"https://www.theguardian.com/uk-news/2026/nov/23/manchester-co-op-live-arena-evacuated-t",
-      "paragraphs": [
-        "<p>Police are working with agencies across Europe after similar incidents occurred at two other Don Toliver concerts</p><p>A group of organised criminals are believed to have carried out robberies during <a href=\"https://www.theguardian.com/uk-news/2026/nov/23/manchester-co-op-live-arena-evacuated-tear-gas-don-toliver-concert\">Don Toliver’s Manchester concert, where an “unknown substance” was released</a>, police have said, with similar incidents having occurred at another two of the US rapper’s gigs in Europe.</p><p>Greater Manchester police said they were working to identify the suspects and the substance involved during the incident at the Co-op Live Arena on Sunday evening.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance\">Continue reading...</a>"
-      ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-      "title": "Google told to halt Belgium datacentre construction over lack of planning permit",
-      "summary": "<p>Greenpeace publishes report showing tech firm is continuing to build despite planning appeal still unresolved</p><p>Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms ",
+      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+      "summary": "<p>Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved</p><p>Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of ",
       "paragraphs": [
-        "<p>Greenpeace publishes report showing tech firm is continuing to build despite planning appeal still unresolved</p><p>Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval.</p><p>“Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, <a href=\"https://www.rtbf.be/article/google-interrompt-les-travaux-de-son-second-data-center-sur-le-chantier-de-farciennes-aiseau-presles-11821782\">told the public broadcaster RTBF</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits\">Continue reading...</a>"
+        "<p>Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved</p><p>Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval.</p><p>“Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, <a href=\"https://www.rtbf.be/article/google-interrompt-les-travaux-de-son-second-data-center-sur-le-chantier-de-farciennes-aiseau-presles-11821782\">told the public broadcaster RTBF</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival",
-      "title": "Jared Kushner’s 70-minute interview reveals naive bias in handling of Putin’s aggression",
-      "summary": "<p>Trump’s son-in-law and senior negotiator paints Russian invasion of Ukraine as a misunderstanding to be resolved</p><p>In the space of a 70-minute interview, Jared Kushner – Donald Trump’s son-in-law and a prominent US negotiator in Russia, Gaza and Iran – probably did more to reveal why the worl",
+      "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+      "title": "Spain to vote in election that could put far right in power for first time since Franco",
+      "summary": "<p>Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox</p><p>Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to",
       "paragraphs": [
-        "<p>Trump’s son-in-law and senior negotiator paints Russian invasion of Ukraine as a misunderstanding to be resolved</p><p>In the space of a 70-minute interview, Jared Kushner – Donald Trump’s son-in-law and a prominent US negotiator in Russia, Gaza and Iran – probably did more to reveal why the world is mired in entrenched conflicts than a thousand geopolitical tomes or seminars.</p><p>During the <a href=\"https://www.youtube.com/watch?v=MTcWEH0vUPA\">conversation</a> this week with Mathias Döpfner, the chief executive of the Axel Springer media publisher, Kushner gave a rare insight into his diplomatic technique, offering a string of homilies that veered close to banalities: “You have nothing until you have something”, “diplomacy is like untying knots on a fishing line for his son”, and “you play the ball from where it lands”.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/27/jared-kushner-interview-peril-putin-corporate-rival\">Continue reading...</a>"
+        "<p>Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox</p><p>Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco<em><strong> </strong></em>Franco in 1975.</p><p>Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the <a href=\"https://www.theguardian.com/world/2026/sep/30/how-europes-housing-crisis-is-fuelling-a-new-movement\">country’s housing crisis</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates",
-      "title": "Spanish prime minister Pedro Sánchez confident of election victory despite polls – as it happened",
-      "summary": "<p>This blog is now closed</p><p><em>Freelance journalist based in Madrid and host of the Sobremesa podcast</em></p><p><strong>Vox has often been portrayed in international coverage as a party of Franco nostalgists whose ultraconservative Catholicism and civil-war rhetoric towards the separatist Cat",
+      "link": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
+      "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
+      "summary": "<p>Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’</p><p>A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels.</p><p>He was",
       "paragraphs": [
-        "<p>This blog is now closed</p><p><em>Freelance journalist based in Madrid and host of the Sobremesa podcast</em></p><p><strong>Vox has often been portrayed in international coverage as a party of Franco nostalgists whose ultraconservative Catholicism and civil-war rhetoric towards the separatist Catalan “enemy within” threatened a return to the worst of Spain’s recent past. </strong></p> <a href=\"https://www.theguardian.com/world/live/2026/nov/27/zelenskyy-putin-trump-comments-russia-ukraine-latest-news-updates\">Continue reading...</a>"
+        "<p>Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’</p><p>A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels.</p><p>He was let go last year after being evacuated to Egypt but his redundancy payment was made to an account to which he has no access. “My family’s situation has become increasingly desperate,” said Mohammad Baraka, a former staffer at the EU border assistance mission (EUBam).</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights",
-      "title": "Norse Atlantic Airways files for bankruptcy and cancels all future flights",
-      "summary": "<p>Norwegian airline tells customers not to come to airports after surging fuel costs caused by Iran war ruin finances</p><p>Norse Atlantic Airways has filed for bankruptcy and cancelled all future flights after surging fuel costs caused by the Iran war ruined its finances.</p><p>The Norwegian airli",
+      "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
+      "summary": "<p>Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him</p><p>They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as ",
       "paragraphs": [
-        "<p>Norwegian airline tells customers not to come to airports after surging fuel costs caused by Iran war ruin finances</p><p>Norse Atlantic Airways has filed for bankruptcy and cancelled all future flights after surging fuel costs caused by the Iran war ruined its finances.</p><p>The Norwegian airline said it was entering insolvency and posted a message on its website telling customers not to come to airports – including passengers stranded away from home. Its collapse came a day after it <a href=\"https://www.theguardian.com/business/2026/nov/26/norse-atlantic-airways-suspends-all-flights-urgent-funding-plea\">put flights on hold with a warning</a> that its finances were critical.</p> <a href=\"https://www.theguardian.com/business/2026/nov/27/norse-atlantic-airways-files-for-bankruptcy-cancels-all-future-flights\">Continue reading...</a>"
+        "<p>Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him</p><p>They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals.</p><p>But in recent months, the family dynasty of <a href=\"https://www.theguardian.com/business/bernard-arnault\">Bernard Arnault</a>, 77, the billionaire head of the LVMH group whose brands range from <a href=\"https://www.theguardian.com/fashion/louis-vuitton\">Louis Vuitton</a> handbags to Tiffany jewellery, has become the subject of speculation about internal rivalry over which of his children could take over the company.</p> <a href=\"https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh\">Continue reading...</a>"
       ],
-      "date": "2026-11-27",
+      "date": "2026-11-28",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
+      "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
+      "summary": "<p>I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death</p><p>One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise.</p><p>My colleagues and I had been working our way through more than",
+      "paragraphs": [
+        "<p>I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death</p><p>One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise.</p><p>My colleagues and I had been working our way through more than 11m death certificates leaked from Rosstat, Russia’s state statistics agency, and<a href=\"https://www.theguardian.com/world/2026/nov/23/russia-war-dead-hidden-toll-ukraine-conflict\"> identifying</a> nearly half a million Russian soldiers who had died in the war in Ukraine.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine\">Continue reading...</a>"
+      ],
+      "date": "2026-11-28",
       "real": true
     }
   ]
