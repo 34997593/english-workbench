@@ -1,121 +1,353 @@
 {
-  "updated": "2026-12-07T03:50:21Z",
+  "updated": "2026-12-08T07:55:25Z",
   "count": 60,
   "articles": [
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
-      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
-      "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
       "paragraphs": [
-        "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister."
+        "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+        "(Image credit: Brendan Smialowski / AFP via Getty Images)"
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
       "paragraphs": [
-        "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war."
+        "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "title": "Israeli strike kills Hamas military chief in Gaza",
-      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+      "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
       "paragraphs": [
-        "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory."
+        "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-      "title": "California could be the first state to require standards for powerful AI models",
-      "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "title": "How 23/5 stock trading could change the markets",
+      "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
       "paragraphs": [
-        "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people."
+        "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-      "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
-      "summary": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
       "paragraphs": [
-        "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation."
+        "A merger between the two companies would have consolidated Elon Musk's power over both."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
-      "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature.",
+      "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
       "paragraphs": [
-        "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
+        "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-      "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
       "paragraphs": [
-        "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life."
+        "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
-      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
-      "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
+      "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
       "paragraphs": [
-        "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled."
+        "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+      "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.<br>",
       "paragraphs": [
-        "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus"
+        "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "summary": "<strong> </strong>\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
       "paragraphs": [
-        "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans"
+        "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills."
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss",
-      "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+      "link": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "title": "Attacks on water systems are now a common feature of war",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/failed-un-leadership-is-failing-un-staff?traffic_source=rss",
+      "title": "Failed UN leadership is failing UN staff",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+      "title": "Messi to consider football future ‘year by year’ after difficult period",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+      "title": "ICE officer kicked in head as their suspect escapes",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "title": "Australian police arrest citizen accused of spying for China",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss",
+      "title": "The Nigerian girls filming their way back to school",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+      "title": "German parties back unified candidate in state vote to block far-right AfD",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
       "summary": "",
       "paragraphs": [
         ""
@@ -125,8 +357,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss",
-      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
       "summary": "",
       "paragraphs": [
         ""
@@ -136,8 +368,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
+      "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
       "summary": "",
       "paragraphs": [
         ""
@@ -147,8 +379,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
-      "title": "American detained by Israel, US Embassy refused to help",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "title": "Lebanese army fires tear gas at Hezbollah supporters",
       "summary": "",
       "paragraphs": [
         ""
@@ -157,234 +389,14 @@
       "real": true
     },
     {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "summary": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "summary": "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate an",
       "paragraphs": [
-        ""
+        "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.</p><p>It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen\">Continue reading...</a>"
       ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
-      "title": "Eisenkot wants to be different from Netanyahu",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-      "title": "Context as Eisenkot says he has formed a new government in Israel",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
-      "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-      "title": "US military launches another boat strike in Caribbean Sea, killing two",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-07",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss",
-      "title": "The Gambia’s incumbent Barrow re-elected for third presidential term",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
-      "title": "Five children killed as landslide buries family home in Ecuador",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
-      "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
-      "title": "Brazil Supreme Court backs law that could slash Bolsonaro’s prison sentence",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss",
-      "title": "Eisenkot announces new government in Israel",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "title": "How Myanmar was finally held accountable for genocide",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss",
-      "title": "Houthi drone strikes iconic Riyadh tower",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
-      "title": "Israel coalition live: Eisenkot says he has formed an emergency government",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-06",
+      "date": "2026-12-08",
       "real": true
     },
     {
@@ -433,13 +445,24 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "summary": "<p>Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan</p><p>The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise in",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+      "summary": "<p>Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades</p><p>A Canadian pilot who <a href=\"https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot\">recently dropped leaflets</a> over Cuba’s capital while",
       "paragraphs": [
-        "<p>Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan</p><p>The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise initiative also appears to be linked to an effort to lift the British veto on a former UAE diplomat’s campaign to become the next UN secretary general.</p><p>Abu Dhabi’s withdrawal from the Quad, a Sudan diplomatic grouping, is designed to show the UAE wants a ceasefire and a rapid transfer to civilian rule. The UAE has been accused of prolonging the Sudan civil war by arming the Rapid Support Forces, a faction accused of numerous war crimes.</p> <a href=\"https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general\">Continue reading...</a>"
+        "<p>Canadian pilot Steven Mylrea, 37, appeared to be active on social media after reported plane crash in the Everglades</p><p>A Canadian pilot who <a href=\"https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot\">recently dropped leaflets</a> over Cuba’s capital while flying a small plane on Friday is said to be missing after a crash in the Florida Everglades during a separate trip.</p><p>However, in an unusual twist, a social media profile linked to the missing pilot, 37-year-old Steven Mylrea, appeared to be active after the reported crash.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida\">Continue reading...</a>"
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-07",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil",
+      "title": "‘Black people are on the outskirts’: map project reveals racial segregation in Brazil",
+      "summary": "<p>Online platform lays out in detail how white people tend to have better access to jobs and infrastructure</p><p>The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas.</p><p",
+      "paragraphs": [
+        "<p>Online platform lays out in detail how white people tend to have better access to jobs and infrastructure</p><p>The bestselling author Bárbara Carine, 39, lives with her husband and their two children overlooking Copacabana beach in Rio de Janeiro, in one of the city’s most expensive areas.</p><p>They are one of only two Black families in the 20-flat building.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/black-people-outskirts-map-project-reveals-racial-segregation-brazil\">Continue reading...</a>"
+      ],
+      "date": "2026-12-07",
       "real": true
     },
     {
@@ -477,24 +500,35 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
-      "title": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
-      "summary": "<p>Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’</p><p>Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives live",
+      "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars",
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "summary": "<p>Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online</p><p>South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring th",
       "paragraphs": [
-        "<p>Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’</p><p>Walking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean funeral: lament for the dead, celebration of lives lived and a determination that those who had gone before should not be forgotten.</p><p>But this was no ordinary funeral. Prime ministers from across the region, Ghana’s president, John Dramani Mahama, and the Barbados national hero Rihanna had gathered for the <a href=\"https://www.youtube.com/watch?v=nRFg9XXyhbM\">opening of the 60-hectare (147-acre) ancestral memorial</a>. The identities of the enslaved African men, women and children buried there had been lost, but centuries after their deaths they were finally being recognised and honoured.</p> <a href=\"https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation\">Continue reading...</a>"
+        "<p>Cherished as a symbol of good fortune, the freebie is being seized from the walls of bank branches and even resold online</p><p>South Korean bank branches have begun taping apologetic notices to their doors after running out of the free new-year calendars that many customers believe will bring them wealth.</p><p>“We have no calendars. We really don’t have any”, <a href=\"https://www.news1.kr/photos/8251096\">read a sign posted</a> on Monday at a branch of NH NongHyup in Incheon, about 30km west of Seoul. “Please don’t get angry.”</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars\">Continue reading...</a>"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
-      "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
-      "summary": "<p>President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’</p><p>France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described a",
+      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "summary": "<p>At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs</p><p></p><p>Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s s",
       "paragraphs": [
-        "<p>President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’</p><p>France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-century Paris, in a move that Emmanuel Macron described as confronting “a dark chapter in France’s history”.</p><p>After 134 years in France, the remains of the four men and two women were handed over at a ceremony at Paris’s Musée de l’Homme. The president described the handover as an “act of truth” aimed at recognising the “crimes that were committed”.</p><p><em>Agence France-Presse and Associated Press contributed reporting</em></p> <a href=\"https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris\">Continue reading...</a>"
+        "<p>At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs</p><p></p><p>Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m.</p><p>The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m).</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper\">Continue reading...</a>"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un",
+      "title": "North Korea calls on its citizens to crowdfund warship construction",
+      "summary": "<p>State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy</p><p>North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donat",
+      "paragraphs": [
+        "<p>State TV aired footage of citizens donating to national projects using a smartphone app, as Kim Jong-un pushes to expand the country’s navy</p><p>North Korea has turned to its citizens to crowdfund the construction of warships, with the country’s state broadcaster airing footage of citizens donating to state projects through a smartphone app, as Pyongyang presses ahead to expand its navy.</p><p><a href=\"https://www.youtube.com/watch?v=mKu-okjQmxc\">The footage</a> was aired on North Korean state broadcaster Korean Central Television on 3 December in a programme about public support for education.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un\">Continue reading...</a>"
+      ],
+      "date": "2026-12-07",
       "real": true
     },
     {
@@ -521,145 +555,112 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
-      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-      "summary": "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to ",
+      "link": "https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology",
+      "title": "Visits to BoM website halved since contentious redesign that cost $96.5m",
+      "summary": "<p>Drop reflects more people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says</p><p>Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weat",
       "paragraphs": [
-        "<p>Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs</p><p>New Chinese entrants to the British car market could prompt manufacturers to drop prices, as they export their home country’s brutal electric vehicle price war, according to the UK boss of one brand.</p><p>Michael Yang, the UK managing director of Geely Auto, said he believed newer manufacturers would offer lower-priced models in the UK with “more price competition”.</p> <a href=\"https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says\">Continue reading...</a>"
+        "<p>Drop reflects more people shifting to app and changes to how information is accessed online, including AI overviews, Bureau of Meteorology chief says</p><p>Visits to the Bureau of Meteorology’s website have halved since a contentious $96.5m redesign last year, as users shifted to the app for weather forecasts and warnings.</p><p>The BoM website received about 359m clicks in the year since the re-launch in <a href=\"https://www.theguardian.com/australia-news/2025/oct/23/new-bureau-meteorology-website-criticism\">October 2025</a>, compared to 685m the previous year, ABC news <a href=\"https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012\">reported</a>.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/08/bom-website-contentious-965m-redesign-visits-halved-bureau-of-meteorology\">Continue reading...</a>"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-      "title": "Riots linked to Papua independence movement in Indonesia kill at least 64",
-      "summary": "<p>Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration</p><p>Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.</",
+      "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+      "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+      "summary": "<p>Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">fre",
       "paragraphs": [
-        "<p>Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration</p><p>Two days of riots linked to the independence ambitions of Indonesia’s easternmost Papua region killed 64 people and displaced thousands across multiple cities, police have said.</p><p>Violence erupted in Papua and elsewhere in the country on Tuesday and Wednesday after an attack on a university residence for Papuan students in Kendari, on Sulawesi island, that left one student dead and several injured.</p> <a href=\"https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia\">Continue reading...</a>"
+        "<p>Potential breach affecting Australia and New Zealand prompts supermarket chain to temporarily close online shopping and Everyday Rewards</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Woolworths has shut down its online shopping services, with customers unable to access either the app or website, after the second cyber-attack on the company within days.</p><p>Users trying to access the company’s website on Tuesday afternoon found a message saying: “We understand this is an inconvenience. We’re currently fixing the issue, and we’ll have the website back as soon as possible. Thank you.”</p> <a href=\"https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack\">Continue reading...</a>"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-      "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-      "summary": "<p>The verdict comes nearly four years after the discovery of parts of her dismembered body in the city</p><p>A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismember",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+      "summary": "<p>At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free ap",
       "paragraphs": [
-        "<p>The verdict comes nearly four years after the discovery of parts of her dismembered body in the city</p><p>A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city.</p><p>Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were <a href=\"https://www.theguardian.com/world/2023/feb/27/ex-husband-and-relatives-charged-with-of-hong-kong-model-as-more-body-parts-found\">accused of killing Choi</a> in February 2023.</p> <a href=\"https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois\">Continue reading...</a>"
+        "<p>At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullock warning rates would have to stay high and 2027 would be “a difficult year for many Australians”.</p><p>“Today’s decision does not mean our job is done. Inflation remains too high and financial conditions will need to remain restrictive,” Bullock said after Tuesday’s unanimous board decision.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026\">Continue reading...</a>"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
-      "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
-      "summary": "<p>Liberal senator defamed Central Land Council chief executive Les Turner in a media release </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardi",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "summary": "<p>Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a h",
       "paragraphs": [
-        "<p>Liberal senator defamed Central Land Council chief executive Les Turner in a media release </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Liberal senator Jacinta Nampijinpa Price has been ordered to pay the head of a large Aboriginal land council $150,000 in damages over a defamatory press release.</p><p>The Central Land Council chief executive, Lesley Turner, <a href=\"https://www.theguardian.com/australia-news/2025/oct/28/jacinta-nampijinpa-price-didnt-care-about-making-false-claims-defamation-trial-told\">sued Price over a July 2024 media release</a> that claimed there was a no-confidence motion against him.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia’s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb\">Continue reading...</a>"
+        "<p>Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A Sydney accountant allegedly spied for China’s civilian intelligence agency by compiling information on Australian leaders and hiring a private investigator, the Australian federal police has said.</p><p>Yixin Shen, a 40-year-old Australian citizen, has been charged with intentional foreign interference and knowingly supporting a foreign intelligence agency after being arrested in the Sydney CBD on Tuesday morning.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb\">Continue reading...</a>"
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+      "summary": "<p>Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching</p><ul><li><p>Listen to the podcast <a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\">Alan Jones on Trial</a></p><",
+      "paragraphs": [
+        "<p>Judge hears closing arguments in trial of former 2GB host, who has pleaded not guilty to 19 counts of indecent assault and two counts of sexual touching</p><ul><li><p>Listen to the podcast <a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\">Alan Jones on Trial</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Alan Jones sponsored a young athlete from “No 1 struggle street”, introducing him to luminaries including former prime minister John Howard, but the “unequal” relationship included nine indecent assaults, a Sydney court has heard.</p><p>Prosecutor Georgina Wright SC said in closing submissions on Tuesday that the court should find the promising sportsman, known as complainant J, did not consent to any sexual contact with the much older man despite returning his declarations of love.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb\">Continue reading...</a>"
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+      "summary": "<p>France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc</p><p>Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organis",
+      "paragraphs": [
+        "<p>France, Italy and Germany among countries rated ‘obstructed’ by Civicus Monitor after year of crackdowns in bloc</p><p>Fundamental democratic freedoms are being eroded across the EU, with more than half the bloc’s population living in countries where the right to protest, speak freely and organise is now significantly restricted, according to a stark global assessment.</p><p>Portugal and Sweden this year joined a growing list of EU member states sliding backwards on basic civil liberties as mass arrests of demonstrators, police violence and threats against journalists increasingly test the bloc’s record on human rights, <a href=\"https://web.civicus.org/GlobalFindings2026\">the report</a> found.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds\">Continue reading...</a>"
+      ],
+      "date": "2026-12-08",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication",
+      "title": "Deported academic Andreas Malm says French police’s claims against him are ‘slander and fabrication’",
+      "summary": "<p>Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence</p><p>The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”.</p",
+      "paragraphs": [
+        "<p>Swedish activist was expelled from France after authorities accused him of supporting ‘radical ecology’ and celebrating Palestinian violence</p><p>The Swedish academic Andreas Malm, who was deported last week by French police, has called their claims against him “pure slander and fabrication”.</p><p>Malm was detained in Paris on Thursday after authorities accused him of being a “proponent of radical ecology” and celebrating Palestinian violence, according to official documents.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/academic-andreas-malm-french-police-slander-fabrication\">Continue reading...</a>"
       ],
       "date": "2026-12-07",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
-      "summary": "<p>Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a ",
+      "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+      "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+      "summary": "<p>Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies</p><p>Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said.</p><p>Speaking after a visit by Volody",
       "paragraphs": [
-        "<p>Traveller did not have symptoms on flight home from DR Congo and would not have been infectious at time, authorities say</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A New South Wales man with a possible Ebola infection will undergo testing at a biocontainment facility in Sydney after returning from the epicentre of a deadly outbreak.</p><p>The man had recently returned from a work trip to the Democratic Republic of the Congo when he reported “non-specific symptoms for an infection consistent with a number of diseases which could include Ebola, malaria, or typhoid”, NSW Health said.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia\">Continue reading...</a>"
+        "<p>Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies</p><p>Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Streeting has said.</p><p>Speaking after a visit by Volodymyr Zelenskyy to London, the defence secretary said Britain’s announcement of a new missiles package for Ukraine was a “direct response to Putin’s attempt to divide and deter Ukraine’s allies”.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy\">Continue reading...</a>"
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "summary": "<p>Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free ap",
+      "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+      "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+      "summary": "<p>Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday</p><p>An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter.</p><p>Jessica La",
       "paragraphs": [
-        "<p>Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history.</p><p>About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb\">Continue reading...</a>"
+        "<p>Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday</p><p>An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by swapping clothes with her daughter.</p><p>Jessica Lancini, 44, escaped from Haren prison in north Brussels on Sunday by changing places with her daughter, reported to be 15, during a family visit.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter\">Continue reading...</a>"
       ],
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
-      "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
-      "summary": "<p>More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7",
+      "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+      "summary": "<p>Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups</p><p>New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the belo",
       "paragraphs": [
-        "<p>More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>For a second week running, Sydney’s auctions have recorded their worst results since the Covid pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday.</p><p>Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to property data firm Cotality.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia’s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting\">Continue reading...</a>"
+        "<p>Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups</p><p>New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre Dame Cathedral in Paris on Monday, adding a modern flourish to the beloved 12th-century landmark.</p><p>The windows were <a href=\"https://www.theguardian.com/world/2026/feb/06/notre-dame-cathedral-claire-tabouret-art-windows\">designed by the contemporary French painter Claire Tabouret</a>, depicting a range of Pentecostal scenes in bright hues of turquoise, yellow, pink and red.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows\">Continue reading...</a>"
       ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
-      "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
-      "summary": "<p><strong>Exclusive</strong>: Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">bre",
-      "paragraphs": [
-        "<p><strong>Exclusive</strong>: Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Environmental regulators have raised “serious concerns” about the “systemic underreporting” of a carcinogenic air pollutant from gas facilities across Australia, warning that the country’s system for tracking industrial pollution is “no longer fit for purpose”, documents released under freedom of information laws reveal.</p><p>The head of the Northern Territory Environment Protection Authority (EPA) warned the federal environment department in March that the underreporting of benzene emissions from Inpex’s Darwin gas facility was likely “not an isolated incident”, correspondence obtained by the advocacy group <a href=\"https://climateintegrity.org.au/\">Climate Integrity</a> shows.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose\">Continue reading...</a>"
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour",
-      "title": "Tories risk throwing grenade at UK-EU relations with plan to leave ECHR, says Labour",
-      "summary": "<p>Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal</p><p>Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, a",
-      "paragraphs": [
-        "<p>Exclusive: EU minister to say Badenoch’s plan could undermine Good Friday agreement as MPs vote on EU deal</p><p>Kemi Badenoch risks undermining the Good Friday agreement with her plan to withdraw from the European convention on human rights (ECHR), the EU relations minister will say on Monday, as Labour and the Conservatives draw battle lines over the issue.</p><p>The Tory leader’s proposal risks “throwing a hand grenade” into the UK’s relationship with the EU, Hamish Falconer will tell MPs, as the Conservatives attempt to block the government’s <a href=\"https://www.theguardian.com/politics/2026/nov/03/andy-burnham-to-unveil-eu-trade-deals-brexit\">recent deal with Brussels</a>.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/tories-eu-european-convention-on-human-rights-labour\">Continue reading...</a>"
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-      "title": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-      "summary": "<p>Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’</p><p>A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by <a href=\"https://www.theguardian.com/world/2021/apr/04/spanish-town-summons-goya-home",
-      "paragraphs": [
-        "<p>Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’</p><p>A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by <a href=\"https://www.theguardian.com/world/2021/apr/04/spanish-town-summons-goya-home-stem-decline\">Francisco de Goya</a>, and whose elegant salons fizzed with the ideas, debates and passions of the <a href=\"https://en.wikipedia.org/wiki/Spanish_Enlightenment\">Spanish Enlightenment</a>, has opened to the public for the first time after being painstakingly reclaimed from ruin.</p><p>The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and Duchess of Osuna.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna\">Continue reading...</a>"
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-      "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-      "summary": "<p>Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models</p><p>Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content co",
-      "paragraphs": [
-        "<p>Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models</p><p>Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train <a href=\"https://www.theguardian.com/technology/artificialintelligenceai\">AI</a> models.</p><p>The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy.</p> <a href=\"https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy\">Continue reading...</a>"
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
-      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-      "summary": "<p>⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence</p><p>Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said.",
-      "paragraphs": [
-        "<p>⁠John Ratcliffe says Russian president plans to break Kyiv this winter but that Kremlin’s assessment of the war was ‘rosier’ than that of US intelligence</p><p>Vladimir Putin is unlikely to consider a diplomatic end to the Ukraine war until at ⁠least next spring, the director of the CIA has said.</p><p>The Kremlin was poised to fight through the winter while Ukraine ⁠holds its ground, ⁠John Ratcliffe said, but Putin might be forced to the negotiating ⁠table as more Russians see Ukraine’s longer-range strikes hitting targets in Moscow and St Petersburg.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief\">Continue reading...</a>"
-      ],
-      "date": "2026-12-06",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
-      "summary": "<p>Police investigation has begun, officials say, into death of child who was Turkish national</p><p>A girl has died after an incident on a small boat crossing the Channel.</p><p>Kent police confirmed on Saturday the child was 11 years old and a Turkish national.</p> <a href=\"https://www.theguardian",
-      "paragraphs": [
-        "<p>Police investigation has begun, officials say, into death of child who was Turkish national</p><p>A girl has died after an incident on a small boat crossing the Channel.</p><p>Kent police confirmed on Saturday the child was 11 years old and a Turkish national.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel\">Continue reading...</a>"
-      ],
-      "date": "2026-12-05",
+      "date": "2026-12-07",
       "real": true
     }
   ]
