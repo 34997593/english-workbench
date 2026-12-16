@@ -1,7 +1,95 @@
 {
-  "updated": "2026-12-15T16:16:57Z",
+  "updated": "2026-12-16T09:58:58Z",
   "count": 60,
   "articles": [
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6075970/morning-news-brief",
+      "title": "Morning news brief",
+      "summary": "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners.",
+      "paragraphs": [
+        "Border Patrol agent charged with murder in killing of Alex Pretti, Trump-hosted G20 summit wraps up, Ukraine and Russia to swap over a thousand prisoners."
+      ],
+      "date": "2026-12-16",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "paragraphs": [
+        "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war."
+      ],
+      "date": "2026-12-16",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
+      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
+      "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
+      "paragraphs": [
+        "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+      "title": "BBC lawyers to question Trump under oath next month in defamation case",
+      "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
+      "paragraphs": [
+        "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
+      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
+      "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms. <br><br>",
+      "paragraphs": [
+        "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+      "paragraphs": [
+        "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "paragraphs": [
+        "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+      "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+      "summary": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
+      "paragraphs": [
+        "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors."
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
     {
       "source": "NPR",
       "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
@@ -25,367 +113,278 @@
       "real": true
     },
     {
-      "source": "NPR",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-      "summary": "A sweeping study of nearly <em>10 million</em> American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-      "paragraphs": [
-        "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-      "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-      "paragraphs": [
-        "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-        "(Image credit: David Paul Morris/Bloomberg via Getty Images)"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "paragraphs": [
-        "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-      "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-      "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-      "paragraphs": [
-        "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-      "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-      "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-      "paragraphs": [
-        "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-      "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of",
-      "paragraphs": [
-        "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of millions of dollars"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
-      "title": "Morning news brief",
-      "summary": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
-      "paragraphs": [
-        "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
-      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
-      "summary": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.",
-      "paragraphs": [
-        "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey."
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-      "title": "More than 50 injured in explosion at concert in Colombia",
+      "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+      "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/how-floridas-crackdown-on-cair-could-have-consequences-beyond-us-muslims?traffic_source=rss",
-      "title": "How Florida’s crackdown on CAIR could have consequences beyond US Muslims",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
+      "title": "Japan’s yen continues slide, nearing low that triggered intervention",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/woman-and-child-narrowly-escape-oncoming-train-in-australia?traffic_source=rss",
-      "title": "Woman and child narrowly escape oncoming train in Australia",
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-fm-tells-eu-settler-violence-should-be-stopped?traffic_source=rss",
-      "title": "Israeli FM tells EU settler violence should be stopped",
+      "link": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
-      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+      "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+      "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss",
-      "title": "When does a hate crime become terrorism?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+      "title": "Mapping the growing threats facing mosques across the US",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/un-report-warns-of-ai-safety-risk-to-childrens-safety?traffic_source=rss",
-      "title": "UN report warns of AI safety risk to children’s safety",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+      "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/from-cold-war-to-star-wars-is-space-the-next-battlefield?traffic_source=rss",
-      "title": "From Cold War to Star Wars: Is space the next battlefield?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+      "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-      "title": "Iran hardliners upset after sidelined reformist Khatami calls for change",
+      "link": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+      "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
+      "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+      "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
-      "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
+      "link": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
+      "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
-      "title": "Hezbollah protesters stage sit-in at Beirut courthouse",
+      "link": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss",
+      "title": "AI is opening a new frontier of exploitation in the Global South",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss",
-      "title": "UK battles Hamas in court over ‘terror group’ designation",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss",
+      "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
-      "title": "India opens rare-earth magnet facility: Why that matters",
+      "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
+      "title": "Should AI be shaped by faith?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
-      "title": "OPEC says it is working to guarantee stability for oil producers and buyers",
+      "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+      "title": "India coal mine blast death toll rises to 18",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/15/womens-world-cup-ticket-sales-cross-one-million-mark-in-second-window?traffic_source=rss",
-      "title": "Women’s World Cup ticket sales cross one-million mark in second window",
+      "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
+      "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss",
-      "title": "Who is Zineb Bentahila, Morocco’s first ambassador to Israel?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss",
+      "title": "Displaced families returning to Iraq’s al-Awja find solidarity and struggle",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
-      "title": "Tunisia court upholds life sentence for Rached Ghannouchi",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+      "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss",
-      "title": "Photographer tells stories of children’s realities in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "title": "Death toll from India’s mine blast rises to at least 18",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss",
-      "title": "Is the EU able to survive Europe’s rising far-right tide?",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-      "title": "‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+      "title": "Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss",
-      "title": "Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss",
-      "title": "Aden: Between the Houthi threat and political disputes",
+      "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
+      "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
-      "title": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+      "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
-      "title": "India to buy $500bn of US goods under trade deal: How did they get here?",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+      "title": "US soldier charged over Polymarket bets on Maduro raid denies wrongdoing",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
@@ -445,6 +444,17 @@
     },
     {
       "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+      "summary": "<p>Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct</p><p>The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.</p><p>The ",
+      "paragraphs": [
+        "<p>Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct</p><p>The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.</p><p>The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird\">Continue reading...</a>"
+      ],
+      "date": "2026-12-15",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
       "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
       "summary": "<p>UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers</p><p>Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that ",
@@ -457,10 +467,10 @@
     {
       "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
-      "summary": "<p>Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases</p><p>Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.</p><p>The acting leader had promised the pardons two weeks ago, and announced on",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+      "summary": "<p>Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases</p><p>Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.</p><p>Delcy Rodríguez had promised the pardons two weeks ago, and announced on M",
       "paragraphs": [
-        "<p>Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases</p><p>Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.</p><p>The acting leader had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon\">Continue reading...</a>"
+        "<p>Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases</p><p>Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.</p><p>Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were due to begin.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon\">Continue reading...</a>"
       ],
       "date": "2026-12-15",
       "real": true
@@ -489,13 +499,13 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
-      "summary": "<p>Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06</p><p>The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88.</p><p>Martin, who was a member of the Libe",
+      "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "summary": "<p>First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe</p><p>New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part",
       "paragraphs": [
-        "<p>Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06</p><p>The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88.</p><p>Martin, who was a member of the Liberal party, served as Canada’s 21st prime minister from 2003 to 2006.</p> <a href=\"https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88\">Continue reading...</a>"
+        "<p>First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe</p><p>New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats.</p><p>The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline.</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks\">Continue reading...</a>"
       ],
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "real": true
     },
     {
@@ -544,121 +554,110 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "summary": "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the",
+      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "summary": "<p>In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-ho",
       "paragraphs": [
-        "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the <a href=\"https://www.theguardian.com/science/2003/nov/13/research.science\">Coriolis effect</a> – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year.</p><p>Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred during December was in 1890.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history\">Continue reading...</a>"
+        "<p>In a statement to the ASX supermarket giant suggests DoorDash as alternative, as Australian federal police say ACT online crime reporting tool down</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Australia cyber-attacks: what we know so far</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li></ul><p>Woolworths says its online shopping services won’t return until 2027 after two cyber-attacks, while the Nationals are calling for its chief executive to be hauled in front of an inquiry to explain why regional producers are paying the price for the supermarket chain’s “stuff-ups”.</p><p>“We know many of you need to plan for the week ahead, so we want you to know that our online services will not be restored until the new year,” Woolworths CEO, Amanda Bardwell, said in a statement to the ASX on Wednesday evening.</p> <a href=\"https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks\">Continue reading...</a>"
       ],
-      "date": "2026-12-11",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
-      "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
-      "summary": "<p><strong>Exclusive</strong>: Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a>",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "summary": "<p>Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-wo",
       "paragraphs": [
-        "<p><strong>Exclusive</strong>: Daughter of Geoffrey Victor Skinner wants his body exhumed and buried with his son in family’s plot</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A Sydney father was mistakenly buried in an unmarked grave with six strangers, including a dead baby, prompting his devastated family to demand urgent reforms to Australia’s destitute burial system.</p><p>Geoffrey Victor Skinner, 72, died of pancreatic cancer in 2018. He was deemed a “person without means” – someone too poor to afford their own funeral.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers\">Continue reading...</a>"
+        "<p>Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies</p><ul><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul> <a href=\"https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update\">Continue reading...</a>"
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-      "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
-      "summary": "<p>Record number believe country headed in wrong direction – but there is one silver lining for Labor</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theg",
+      "link": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+      "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+      "summary": "<p>In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-emai",
       "paragraphs": [
-        "<p>Record number believe country headed in wrong direction – but there is one silver lining for Labor</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.</p><p>Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of voters said this year was worse than they anticipated and that they expected 2027 would be worse again. But in a rare silver lining for Labor, the vast majority of Australians <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/more-affordable-homes-mean-house-prices-must-come-down-this-is-a-hard-truth\">want house prices to keep falling </a>or level out, with only a slim minority wanting property to increase again.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic\">Continue reading...</a>"
+        "<p>In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subscribe-guardian-australia-lifestyle-culture?CMP=cvau_sfl\">Get our weekend culture and lifestyle email</a></p></li></ul><p>Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it”.</p><p>In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credited on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week.</p><p><strong><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subscribe-guardian-australia-lifestyle-culture?CMP=copyembed\">Sign up for the fun stuff with our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning</a></strong></p> <a href=\"https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman\">Continue reading...</a>"
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-      "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-      "summary": "<p>Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7j",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "summary": "<p>As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subs",
       "paragraphs": [
-        "<p>Cotality analysis shows capital cities with highest growth in 2025 most affected by combination of interest rate rises and property tax changes</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Perth and Brisbane’s house price declines have overtaken Sydney’s as Australia’s <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates\">housing downturn</a> accelerates towards the end of the year.</p><p>The smaller capital cities, which recorded the fastest upswings in 2025, are now on track for the most severe corrections as home sales slip, property data business Cotality reported on Wednesday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows\">Continue reading...</a>"
+        "<p>As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies</p><ul><li><p><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subscribe-guardian-australia-lifestyle-culture?CMP=cvau_sfl\">Get our weekend culture and lifestyle email</a></p></li></ul><p></p><p><em><strong>Warning:</strong> Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died.</em></p><p>Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and <em>ngangkari </em>(traditional healer), has died aged 82.</p><p><strong><a href=\"https://www.theguardian.com/lifeandstyle/2026/sep/25/saved-for-sunday-newsletter-email-signup-subscribe-guardian-australia-lifestyle-culture?CMP=copyembed\">Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning</a></strong></p> <a href=\"https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82\">Continue reading...</a>"
       ],
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-      "summary": "<p>A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a>",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "summary": "<p>Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w",
       "paragraphs": [
-        "<p>A number of people have become ‘severely ill’ in NSW and Victoria after having the unapproved treatments, the TGA and Ahpra say</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions.</p><p>The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions\">Continue reading...</a>"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "summary": "<p>New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-victorian-who-won-vic-state-poll-lates",
-      "paragraphs": [
-        "<p>New opposition leader Ellen Sandell tells hundreds gathered at Trades Hall the Liberal government has shown its ‘true colours’ already</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/dec/04/victoria-election-results-2026-victorian-who-won-vic-state-poll-latest-votes-count-map-seats-upper-house\">Full Victorian election results: votes tracker and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a> </p></li></ul><p>The Greens said they would replace Labor. Now they have – becoming <a href=\"https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor\">the official opposition</a> in Victorian parliament. On Tuesday, they marked the moment at a venue steeped in Labor history.</p><p>The <a href=\"https://www.theguardian.com/australia-news/2026/dec/02/who-is-ellen-sandell-the-climate-activist-set-to-become-first-greens-opposition-leader-in-victoria\">opposition leader, Ellen Sandell</a>, addressed about 850 people gathered at Trades Hall, the spiritual home of the labour movement, vowing to be the “people’s opposition” to loud applause.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia’s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement\">Continue reading...</a>"
+        "<p>Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected by the state’s planning commission because of unacceptable risks to human health.</p><p>Residents of the village of Lue, who have fought the proposal for years, said the Independent Planning Commission had made “the right decision” in rejecting the Bowdens silver project, which sought to extract and process up to 30m tonnes of ore over 23 years.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects\">Continue reading...</a>"
       ],
       "date": "2026-12-15",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-      "title": "Far-right AfD leader to set up ‘remigration’ unit in Saxony-Anhalt – Europe live",
-      "summary": "<p>Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster\">Saxony-Anhalt’s far-right government ",
+      "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+      "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+      "summary": "<p>The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit </p><p>But <strong>the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow</strong> after ​a ‌large-scale ‌US-brokered exchange of ",
       "paragraphs": [
-        "<p>Ulrich Siegmund also says he plans to introduce a ‘mandatory work requirement’ for asylum seekers in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster\">Saxony-Anhalt’s far-right government moves to exit public broadcaster</a></p></li><li><p><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions</a></p></li></ul><p>Let’s bring you a bit more on the AfD’s controversial media plans, which will be discussed tomorrow…</p><p><strong>As they continue their Q&amp;A, I will keep an eye on their exchanges,</strong> but also look for other topics to bring you from across Europe.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Continue reading...</a>"
+        "<p>The meeting between Macron and Zelenskyy comes after Trump made a series of critical comments about Ukraine’s leadership at G20 summit </p><p>But <strong>the ⁠Kremlin said that there ⁠are no ⁠plans for Kushner and Witkoff to come to ⁠Moscow</strong> after ​a ‌large-scale ‌US-brokered exchange of Russian ‌and Ukrainian prisoners of war – despite their several previous trips to see Russia’s Vladimir Putin.</p><p><strong>US envoy Jared Kushner hailed a major Ukraine-Russia prisoner of war swap as a “great breakthrough” as he and Steve Witkoff arrived in Belarus on Wednesday to oversee the exchange.</strong></p> <a href=\"https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news\">Continue reading...</a>"
+      ],
+      "date": "2026-12-16",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+      "summary": "<p>Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place</p><p>Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections",
+      "paragraphs": [
+        "<p>Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place</p><p>Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France.</p><p>The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his <a href=\"https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan\">10-year plan</a> would set out new options for a deeper relationship. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit\">Continue reading...</a>"
+      ],
+      "date": "2026-12-16",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "summary": "<p>Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires</p><p>Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, wit",
+      "paragraphs": [
+        "<p>Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more intense wildfires</p><p>Areas protected for wildlife and biodiversity across Europe are more than twice as likely to burn as they were two decades ago, with nature-rich ecosystems disproportionately affected by wildfires in recent years.</p><p>Nearly a third of the area that burned between 2020 and 2025 was inside Europe’s conservation areas, according to a Guardian analysis of wildfire data. That compares with 13% of the area burned between 2002 and 2006 that was inside a protected area.</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk\">Continue reading...</a>"
+      ],
+      "date": "2026-12-16",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+      "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+      "summary": "<p>White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms</p><p>The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the co",
+      "paragraphs": [
+        "<p>White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms</p><p>The White House has published a 3,000-word declaration from the G20 leaders summit which made no mention of Ukraine, or Russia’s ongoing invasion of the country – hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister Sergei Lavrov.</p><p>Donald Trump scrambled to get the summit back on track after rambling speeches and a late night at his Mar-a-Lago club on Monday, where Rubio, the US secretary of state, and the US vice-president had friendly exchanges with Lavrov that attracted widespread criticism.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches\">Continue reading...</a>"
       ],
       "date": "2026-12-15",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions",
-      "title": "‘The AfD is a completely irrational party’ – Kate Connolly and Philip Oltermann answered your quesitons",
-      "summary": "<p>Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p><p><strong><a href=\"https://www",
+      "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "title": "New Israeli foreign minister promises to crack down on settler violence",
+      "summary": "<p>Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine</p><p>Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to bac",
       "paragraphs": [
-        "<p>Can the AfD’s victory in Saxony-Anhalt be contained? Our Berlin correspondent and European culture editor answered your questions.</p><p><strong>Ask a question: log in or sign up </strong><a href=\"https://profile.theguardian.com/signin\"><strong>here</strong></a></p><p><strong><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249641\">Mikeyboy</a> asks</strong>: There seems to be split happening between the East and West of Germany now with the East having sympathy for autocratic Russian like leadership, why is this and could it lead to the old pre wall divisions.</p><p><strong><a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249646\">meaningfulvote</a> adds: </strong>Is this still a legacy of re-unification in 1989?</p><p>Hi <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249641\">Mikeyboy</a> and <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions#comment-176249646\">meaningfulvote</a>, I thought I’d try to answer your questions together as they’ve landed in the same area. While it’s undeniably the case that the AfD has experienced its electoral breakthrough in the eastern states, I think we’ve got to a place now where we can no longer say: this is just a GDR hangover. The AfD was founded in western Germany by western Germans, and it’s currently polling in second place across the west: in Lower Saxony, North-Rhine Westphalia, Rhineland Palatinate, Baden-Württemberg, Hesse, the Saarland and Bavaria. You can’t explain that away with the mistakes of re-unification. That said, I think it’s also right to say the authority of the big established parties of the political centre, the <em>Volksparteien</em>, has crumbled quicker in the east than in the west. This is in part because these had shorter roots in these parts of the country or less credibility – the Social Democrats were banned in the GDR, after all. And my impression is that to many eastern Germans political authority looks different to how it looks to many voters in the west: engaging yourself politically doesn’t mean joining a party, a union or a <em>Verein</em>, but going to a rally or a march (the AfD still has the lowest membership numbers of all the parties in the Bundestag). And it means that the AfD’s anarchic, disorganised appearance is perceived as a plus. As to the question of whether there was enough integration after the wall came down, to meet the aspirations of those in east: let’s remember that just before the AfD entered the Bundestag for the first time, the German chancellor, the German president, and the leader of the opposition in parliament were all politicians who had grown up in the east.</p><p>I think the problem with the “they will eat themselves from within” view is that that is exactly what we have seen happening to the AfD for the last thirteen years. But in practice that seems to mean the more moderate figures in the AfD get eaten by the hardliners, and the nativists become ever stronger.</p> <a href=\"https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions\">Continue reading...</a>"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-      "title": "Germany’s first far-right state leader vows to open office to oversee mass deportations",
-      "summary": "<p>Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Europ",
-      "paragraphs": [
-        "<p>Saxony-Anhalt premier Ulrich Siegmund also promises compulsory work for asylum seekers in inaugural address to state parliament</p><ul><li><p><a href=\"https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates\">Europe live – latest updates</a></p></li></ul><p>Germany’s first far-right state leader since the second world war has said his new administration will immediately set up an office to oversee the mass deportation of unauthorised migrants and enforce mandatory work for asylum seekers.</p><p><a href=\"https://www.theguardian.com/world/2026/dec/08/ulrich-siegmund-far-right-german-state-leader-afd-masks-extremist-agenda\">Ulrich Siegmund</a>, the Alternative für Deutschland’s (AfD) premier of Saxony-Anhalt, claimed in his inaugural address to the state parliament in Magdeburg on Tuesday that his <a href=\"https://www.theguardian.com/world/2026/sep/06/saxony-anhalt-germany-afd-exit-poll-ulrich-siegmund\">narrow victory in September’s state elections</a> showed “a level of desire for change not seen since 1990”, the year of German reunification.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations\">Continue reading...</a>"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
-      "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
-      "summary": "<p>The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato </p><p>Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a <a href=\"https://www.theguardian.com/technology/2026/dec/14/uk-accuses-rus",
-      "paragraphs": [
-        "<p>The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato </p><p>Andy Burnham had intended to arrive at the G20 in Miami having landed a tough message blaming Russia for a <a href=\"https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector\">cyber-attack on the UK energy sector</a> in June, and to be at the forefront of European leaders criticising Putin.</p><p>So he will have been shocked to find himself criticised for going soft on Russia by the former prime minister Boris Johnson. He was also criticised by Johnson’s close ally, the former defence secretary Ben Wallace.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato\">Continue reading...</a>"
-      ],
-      "date": "2026-12-15",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange",
-      "title": "Russia and Ukraine to exchange more than 3,400 prisoners over two days",
-      "summary": "<p>Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks</p><p>Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home.",
-      "paragraphs": [
-        "<p>Largest exchange since Russia’s full-scale invasion is expected, the only concrete outcome so far from talks</p><p>Russia and Ukraine have begun what is expected to be the largest prisoner exchange since the start of Moscow’s full-scale invasion, allowing more than 3,400 prisoners to return home.</p><p>Donald Trump announced the exchange last week after telephone calls with Vladimir Putin and Volodymyr Zelenskyy, securing an agreement for each side to release 1,702 prisoners.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange\">Continue reading...</a>"
+        "<p>Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine</p><p>Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine.</p><p>Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\">since Gadi Eisenkot’s new government took office</a> with a promise to restore Israel’s international standing.</p> <a href=\"https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame\">Continue reading...</a>"
       ],
       "date": "2026-12-15",
       "real": true
