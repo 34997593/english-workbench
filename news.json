@@ -1,11 +1,89 @@
 {
-  "updated": "2026-12-19T01:45:12Z",
+  "updated": "2026-12-20T01:29:16Z",
   "count": 60,
   "articles": [
     {
       "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "paragraphs": [
+        "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+      "paragraphs": [
+        "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+      "paragraphs": [
+        "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "paragraphs": [
+        "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+      "paragraphs": [
+        "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+      "paragraphs": [
+        "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+        "(Image credit: Courtesy of Mrinank Sharma and Jeff Wu. Screengrab from NPR's Machine Gods.)"
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
+      "paragraphs": [
+        "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press."
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "NPR",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
       "paragraphs": [
         "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women."
@@ -36,87 +114,75 @@
       "real": true
     },
     {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+      "title": "Why are US servicemen leaving the military?",
+      "summary": "",
       "paragraphs": [
-        "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case."
+        ""
       ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
-      "paragraphs": [
-        "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-      "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
-      "paragraphs": [
-        "Artificial. '/> Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone."
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-      "title": "Remembering artist, writer and filmmaker Frank Miller",
-      "summary": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include <em>Sin City, The Amazing Spider-Man and Daredevil</em>. <em>Originally broadcast in 2005.</em>",
-      "paragraphs": [
-        "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005."
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
-      "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
-      "paragraphs": [
-        "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington."
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-      "summary": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.<br>",
-      "paragraphs": [
-        "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson."
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-      "title": "How does parental leave affect consumption habits?",
-      "summary": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-      "paragraphs": [
-        "'/> How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-        "(Image credit: AP Illustration / Peter Hamlin/AP Photo/AP Illustration / Pete)"
-      ],
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
-      "title": "Belgian inmates stage prison break worthy of cinema",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+      "title": "Iraqi militias protest government disarmament order",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+      "title": "Jordan to execute three men for deadly church attack, state media say",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "title": "Anti-govt protests erupt in Israel",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "title": "Why has Nigeria’s national power grid crashed again?",
       "summary": "",
       "paragraphs": [
         ""
@@ -126,8 +192,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
-      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
       "summary": "",
       "paragraphs": [
         ""
@@ -137,8 +203,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "title": "Iran claims the US is arming dissidents. Is it true?",
       "summary": "",
       "paragraphs": [
         ""
@@ -148,8 +214,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
-      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "link": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "title": "UN set for caretaker leader: Here’s what we know",
       "summary": "",
       "paragraphs": [
         ""
@@ -159,8 +225,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
-      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
       "summary": "",
       "paragraphs": [
         ""
@@ -170,8 +236,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
       "summary": "",
       "paragraphs": [
         ""
@@ -181,211 +247,145 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
-      "title": "Canada’s commitment to international law stops at Palestine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "title": "Police fire tear gas as anti-government protests sweep France",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+      "title": "Three survivors rescued after US boat strike in Pacific",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+      "title": "Israel imposes sweeping movement restrictions across West Bank",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-      "title": "US government to extend Trump tariff refunds to small importers",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+      "title": "Spotify Wrapped: How much does it know about you?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
-      "title": "China launches new remote sensing satellite",
+      "link": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+      "title": "Why does London say Wallahi?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
-      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
-      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
+      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
-      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
-      "title": "How tricky will it be to scrap the House of Lords?",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
-      "title": "Serbia raises death toll from arms factory explosions to 16 people",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
@@ -445,22 +445,44 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "summary": "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Ange",
+      "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "summary": "<p>Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities</p><p>Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers",
       "paragraphs": [
-        "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.</p><p>“With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the <a href=\"https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/?bt_ee=gBFwE0qfQFn9WuL__z9WNEzyJgL0Xe1GFnq38Ytsr4Kb90W1ZeuGW9M59Zh31h6i&amp;bt_ts=1797617594262#recipient_hashed=5518e0b78ca13e1ab28485e2c6d7ffc37670bb9184cb739646740a982d3d1136&amp;recipient_salt=62a753a76850831e3244ed90fb9eb7023208423be3cf7dfa9dc462f59359bb2a&amp;utm_medium=email&amp;utm_source=exacttarget&amp;utm_campaign=Breaking%20News&amp;utm_content=Genevieve%20Bujold,%20Star%20of%20%27Anne%20of%20the%20Thousand%20Days,%27%20%27Obsession%27%20and%20%27Coma,%27%20Dies%20at%2084,%202026-12-18%2010:08:35__&amp;utm_term=c7d63955-664d-4e23-b47a-a2e66b8ebfa7\">Hollywood Reporter</a>. “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life.</p> <a href=\"https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead\">Continue reading...</a>"
+        "<p>Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities</p><p>Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region\">particularly powerful El Niño</a>, Ecuador’s president, Daniel Noboa, has said.</p><p>At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
+      "summary": "<p>Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement</p><p>The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana ",
+      "paragraphs": [
+        "<p>Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement</p><p>The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro.</p><p>“They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!”</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people\">Continue reading...</a>"
+      ],
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
       "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "<p>Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the ",
+      "summary": "<p>Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip",
       "paragraphs": [
-        "<p>Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.</p><p>The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly <a href=\"https://www.theguardian.com/environment/2026/sep/21/super-el-nino-temperature-record\">centuries</a>, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america\">Continue reading...</a>"
+        "<p>Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay</p><p>A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.</p><p>The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly <a href=\"https://www.theguardian.com/environment/2026/sep/21/super-el-nino-temperature-record\">centuries</a>, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america\">Continue reading...</a>"
+      ],
+      "date": "2026-12-19",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "summary": "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Ange",
+      "paragraphs": [
+        "<p>Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career</p><p>Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.</p><p>“With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the <a href=\"https://www.hollywoodreporter.com/movies/movie-news/genevieve-bujold-dead-anne-of-thousand-days-obsession-coma-1236780191/?bt_ee=gBFwE0qfQFn9WuL__z9WNEzyJgL0Xe1GFnq38Ytsr4Kb90W1ZeuGW9M59Zh31h6i&amp;bt_ts=1797617594262#recipient_hashed=5518e0b78ca13e1ab28485e2c6d7ffc37670bb9184cb739646740a982d3d1136&amp;recipient_salt=62a753a76850831e3244ed90fb9eb7023208423be3cf7dfa9dc462f59359bb2a&amp;utm_medium=email&amp;utm_source=exacttarget&amp;utm_campaign=Breaking%20News&amp;utm_content=Genevieve%20Bujold,%20Star%20of%20%27Anne%20of%20the%20Thousand%20Days,%27%20%27Obsession%27%20and%20%27Coma,%27%20Dies%20at%2084,%202026-12-18%2010:08:35__&amp;utm_term=c7d63955-664d-4e23-b47a-a2e66b8ebfa7\">Hollywood Reporter</a>. “She loved two things above all, her family and cinema. That devotion never wavered. She taught us to be true to ourselves and to walk our own path, a lesson evident in both her work and the way she lived her life.</p> <a href=\"https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead\">Continue reading...</a>"
       ],
       "date": "2026-12-18",
       "real": true
@@ -474,28 +496,6 @@
         "<p>Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped</p><p><a href=\"https://www.theguardian.com/world/canada\">Canada</a>’s top court said on Friday that laws allowing police to <a href=\"https://www.theguardian.com/world/2022/oct/26/canada-court-police-traffic-stops-racial-profiling\">arbitrarily stop motorists</a> violated their rights, as such powers disproportionately led to racial profiling.</p><p>The <a href=\"https://decisions.scc-csc.ca/scc-csc/scc-csc/en/item/21804/index.do\">landmark ruling</a> related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police\">Continue reading...</a>"
       ],
       "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "summary": "<p>International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro</p><p>The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as par",
-      "paragraphs": [
-        "<p>International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro</p><p>The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator <a href=\"https://www.theguardian.com/world/nicolas-maduro\">Nicolás Maduro</a>.</p><p>Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga are <a href=\"https://www.icc-cpi.int/news/situation-venezuela-i-icc-judges-unseal-arrest-warrants-against-alexander-enrique-granko\">accused</a> of committing the crimes of imprisonment, torture, persecution, rape and other forms of sexual violence between March 2017 and May 2020.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela\">Continue reading...</a>"
-      ],
-      "date": "2026-12-17",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "summary": "<p>Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges</p><p>A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune",
-      "paragraphs": [
-        "<p>Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges</p><p>A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he should be immune from prosecution ⁠as the head of a sovereign ⁠country.</p><p>Sitting heads of state are ​immune from prosecution in foreign courts under a longstanding tenet of international law that is seen as fundamental to diplomacy.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court\">Continue reading...</a>"
-      ],
-      "date": "2026-12-17",
       "real": true
     },
     {
@@ -555,112 +555,112 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "summary": "<p>Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "summary": "<p>The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free ",
       "paragraphs": [
-        "<p>Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station.</p><p>The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station\">Continue reading...</a>"
+        "<p>The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The home affairs department has taken some services offline as cyber-attacks continue to <a href=\"https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest\">hit Australian businesses</a> and organisations, with Kmart and Aldi among the latest affected.</p><p>A notice on the government department’s website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more\">Continue reading...</a>"
+      ],
+      "date": "2026-12-20",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "summary": "<p>Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u",
+      "paragraphs": [
+        "<p>Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p></p><p>Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past.</p><p>Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise\">Continue reading...</a>"
       ],
       "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
-      "summary": "<p>Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "title": "Prince William names Sydney as host of 2027 Earthshot prize with region ‘rising to meet’ challenges facing planet",
+      "summary": "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"h",
       "paragraphs": [
-        "<p>Use of GLP-1 drugs to manage obesity will continue at Australians’ own cost as manufacturer calls decision ‘disappointing’</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Australians using expensive weight-loss drugs to manage obesity will have to continue doing so at private cost, after the nation’s pharmaceutical expert body rejected an amended push to subsidise the medications.</p><p>The Pharmaceutical Benefits Advisory Committee (PBAC) published on Friday the outcomes from its November meeting, where it decided not to recommend Novo Nordisk’s revised proposal to list Wegovy for established cardiovascular disease with obesity.</p> <a href=\"https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected\">Continue reading...</a>"
+        "<p>Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Sydney has been revealed as the 2027 host city for the <a href=\"https://www.theguardian.com/environment/earthshot-prize\">Earthshot prize</a>, the prestigious environmental award founded by Prince William.</p><p>The event is being hailed as a special celebration of Australia, New Zealand and the Pacific Islands amid a global call to arms for environmental leadership.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
-      "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
-      "summary": "<p>Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=",
+      "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "summary": "<p>About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme</p><p>• <a href=\"https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs\">You’re getting your life back’: success stories from alcohol addiction",
       "paragraphs": [
-        "<p>Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Former broadcaster Alan Jones is free to travel around the country during a months-long wait for a verdict in his marathon sexual abuse trial.</p><p>Sydney’s longtime top-rating breakfast host has maintained his silence for the past 20 weeks after pleading not guilty to 21 charges of indecent assault and sexual touching without consent.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb\">Continue reading...</a>"
+        "<p>About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme</p><p>• <a href=\"https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs\">You’re getting your life back’: success stories from alcohol addiction scheme</a></p><p></p><p>Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addiction in an NHS trial where they will be remotely monitored at home instead of spending weeks in rehabilitation.</p><p>The £2m study, which is about to launch, will examine if that approach helps people who drink dangerously large amounts of alcohol to dramatically reduce their consumption or quit altogether.</p> <a href=\"https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-      "summary": "<p>David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free ",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "summary": "<p>As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas</p><p>Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a <a href=\"https://www.theguardian.com/au",
       "paragraphs": [
-        "<p>David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Victorian premier, Jess Wilson, has ordered one of her party’s newly elected MPs to take leave after police launched an investigation into allegations he groomed a teenager.</p><p>The allegations against the member for Bayswater, David Kitchen, first reported by the Herald Sun, which did not name him,<strong> </strong>relate to a complainant who was a teenager at the time and date back almost two decades.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb\">Continue reading...</a>"
+        "<p>As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas</p><p>Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a <a href=\"https://www.theguardian.com/australia-news/2026/aug/05/labor-plans-migration-cuts-as-tony-burke-pulls-out-of-major-speech\">go-slow on visa approvals</a> put in place by the Albanese government causing many personal and career turmoil.</p><p>Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
-      "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
-      "summary": "<p>Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator</p><p>In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph ",
+      "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "summary": "<p>Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators</p><p>French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shop",
       "paragraphs": [
-        "<p>Southern Arrernte people, many of them women, collected rare animal specimens long credited to European telegraph operator</p><p>In the 1890s, hundreds of specimens of desert animals that were largely unknown to western science were distributed to museums around the world from a remote telegraph station in the Red Centre of Australia.</p><p>The extraordinary specimens included rare marsupials that are now extinct, such as the lesser bilby and the pig-footed bandicoot, and had been collected by up to 150 Southern Arrernte people in the outback.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors\">Continue reading...</a>"
+        "<p>Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators</p><p>French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day before Christmas.</p><p>Police, who stepped up checks of people and bags notably at large train stations, apprehended 370 people nationwide, the interior ministry said. It also published figures that showed turnout at 73,000 nationwide was down on previous weekends of protest.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
-      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-      "summary": "<p>On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998</p><p>A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London ",
+      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "<p>Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia</p><p>Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, o",
       "paragraphs": [
-        "<p>On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998</p><p>A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks to a London rare book dealer nearly 30 years after it was stolen from a Polish reading room.</p><p>The copy of Copernicus’s De Revolutionibus Orbium Coelestium (On the Revolutions of the Heavenly Spheres) – one of only a few hundred known to survive – vanished in 1998 when a man posing as a scientist under a false identity is believed to have smuggled it out of a reading room in Kraków.</p> <a href=\"https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found\">Continue reading...</a>"
+        "<p>Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia</p><p>Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three other people, officials have said.</p><p>The Security Service of Ukraine, known as the SBU, said in a statement on Saturday that the suspect had planted the car bomb on the orders of Russian intelligence services before fleeing to Belarus.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-      "title": "German states appoint working group to examine possible AfD ban",
-      "summary": "<p>Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party</p><p>Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster",
+      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "<p>Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month</p><p>Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK.</p><p>Zaluzhnyi, 53, took up the diplomatic role in 2",
       "paragraphs": [
-        "<p>Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party</p><p>Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which <a href=\"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt\">won its first state leadership</a> earlier this month.</p><p>Twelve of the 16 federal states voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria rejected the motion.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd\">Continue reading...</a>"
+        "<p>Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month</p><p>Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK.</p><p>Zaluzhnyi, 53, took up the diplomatic role in 2024 after he was dismissed from his post as Ukraine’s top military commander by the president, Volodymyr Zelenskyy.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary": "<p>Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month</p><p>Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after <a href=\"https://www.theguardian.com/world/2026/nov/17/ukr",
+      "link": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "<p>Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home</p><p>A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home.</p><p>Although born in Britain, Charles, an onl",
       "paragraphs": [
-        "<p>Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month</p><p>Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after <a href=\"https://www.theguardian.com/world/2026/nov/17/ukraine-strikes-critical-damage-russia-kerch-bridge-crimea\">similar strikes last month</a> brought down the parallel roadway.</p><p>The attacks led to a suspension of rail traffic but initial reports suggest the damage was not severe. Russia’s transport ministry said train traffic had been restarted after a halt of what appears to have been a few hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia\">Continue reading...</a>"
+        "<p>Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home</p><p>A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home.</p><p>Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-      "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-      "summary": "<p>Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it</p><p>What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a <a href=\"https://turismomerida.org/what-to-see/roman-theatre/\">ma",
+      "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "summary": "<p>As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries</p><p>For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public me",
       "paragraphs": [
-        "<p>Fed up with state of highway in Extremadura, man sends tongue-in-cheek message to Italian PM asking her to fix it</p><p>What have the Romans ever done for the south-western Spanish region of Extremadura? Apart from bequeathing it a <a href=\"https://turismomerida.org/what-to-see/roman-theatre/\">magnificent theatre</a> and <a href=\"https://turismoextremadura.com/en/w/the-roman-aqueduct-of-los-milagros\">aqueduct</a> in Mérida, a <a href=\"https://turismoambrozcaparra.es/roman-city-of-caparra/?lang=en\">rare four-sided arch in Cáparra</a>, and an imposing <a href=\"https://en.wikipedia.org/wiki/Alc%C3%A1ntara_Bridge\">stone bridge in Alcántara</a>, they also built a road known as the “<em>calzada </em><em>romana</em>”, which is now a ragged, potholed and dangerous shadow of its former imperial glory.</p><p>Fed up with bureaucratic impasses in Spain, one local man from the nearby town of Valdelacalzada has written <a href=\"https://www.facebook.com/gerardo.tamayogonzalez/posts/pfbid02PgT7gAngdhNRRBrtxwonLpg1swGcj6tR9Q2LNRukFH9di4YzmujXjqnnghHBbjHJl\">a tongue-in-cheek letter</a> to Italy’s prime minister, Giorgia Meloni, asking her to oversee the repair of the thoroughfare her ancestors constructed.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral\">Continue reading...</a>"
+        "<p>As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries</p><p>For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict.</p><p>In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "summary": "<p>Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund</p><p>Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to r",
-      "paragraphs": [
-        "<p>Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund</p><p>Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier appearing to reverse a plan to freeze their funding after a torrent of criticism and a warning he would be “a danger to women” if it went ahead.</p><p>Ulrich Siegmund, the new state leader for the Alternative für Deutschland (AfD), announced a budget freeze as soon as the party came to power last week. Police and schools would be exempt, but not Saxony-Anhalt’s 19 shelters for women and children fleeing violence, the party indicated.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding\">Continue reading...</a>"
-      ],
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "real": true
     }
   ]
