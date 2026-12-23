@@ -1,121 +1,209 @@
 {
-  "updated": "2026-12-22T03:35:12Z",
+  "updated": "2026-12-23T02:58:19Z",
   "count": 60,
   "articles": [
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
       "paragraphs": [
-        "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment."
+        "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-      "title": "2026: The images that stayed with us",
-      "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
       "paragraphs": [
-        "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them."
+        "'/> Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
       "paragraphs": [
-        "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon."
+        "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-      "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
       "paragraphs": [
-        "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United."
+        "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-      "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
       "paragraphs": [
-        "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent."
+        "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
       "paragraphs": [
-        "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\""
+        "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-      "title": "Doomsday prepping is having a mainstream moment. Here's why",
-      "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.<br><br>",
       "paragraphs": [
-        "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement."
+        "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
-      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
-      "summary": "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
       "paragraphs": [
-        "Look a little deeper at the 2026 midterm election results and there are even more lessons — and questions — for Democrats and Republicans moving into the wide open 2028 presidential contest."
+        "Officials believe the hackers seek financial gain, not widespread disruption."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6077471/estrogen-cream-aging-menopause-skin",
-      "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
-      "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking.",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+      "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
       "paragraphs": [
-        "'/> Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy is lacking."
+        "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "NPR",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
+      "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
       "paragraphs": [
-        "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments."
+        "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families."
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
+      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
+      "title": "SpaceX completes historic double-catch of orbital rocket",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-23",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
       "summary": "",
       "paragraphs": [
         ""
@@ -125,8 +213,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-      "title": "SpaceX catches Starship booster, part one of double catch",
+      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
       "summary": "",
       "paragraphs": [
         ""
@@ -136,8 +224,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-      "title": "Eisenkot leaves for first meeting with President Trump",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
+      "title": "Crane falls onto six-storey apartment building in Istanbul",
       "summary": "",
       "paragraphs": [
         ""
@@ -147,8 +235,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss",
-      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
       "summary": "",
       "paragraphs": [
         ""
@@ -158,8 +246,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+      "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
       "summary": "",
       "paragraphs": [
         ""
@@ -169,8 +257,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
-      "title": "Six-storey building collapses in Konya, Turkiye",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+      "title": "Maradona’s medical team sentenced over football legend’s death",
       "summary": "",
       "paragraphs": [
         ""
@@ -180,8 +268,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
-      "title": "Poland detains four suspected of Russia-linked arson plots",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
       "summary": "",
       "paragraphs": [
         ""
@@ -191,8 +279,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+      "title": "Are Hezbollah protests an existential fight?",
       "summary": "",
       "paragraphs": [
         ""
@@ -202,8 +290,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+      "title": "Blackouts and high prices dim Christmas in Cuba",
       "summary": "",
       "paragraphs": [
         ""
@@ -213,178 +301,112 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss",
+      "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
-      "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
-      "title": "Iraq condemns drone strike amid suspicion of assassination",
+      "link": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-      "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+      "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
+      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+      "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "title": "Live: Trump meets Israel’s Eisenkot, says ‘no immediate plan’ on Iran",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
+      "title": "Can the war in Sudan widen into a regional conflict?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-      "title": "Manchester United go rock bottom of the Premier League",
-      "summary": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "summary": "<p>Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave</p><p>The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.</p><p>Markwayne Mullin, homeland security secretary, said in a social media pos",
       "paragraphs": [
-        ""
+        "<p>Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave</p><p>The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation.</p><p>Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or face immediate deportation and ​removal.”</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "real": true
     },
     {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-      "summary": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "summary": "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the K",
       "paragraphs": [
-        ""
+        "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.</p><p>At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "title": "Four people killed in drone attack on Iraq highway",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-      "title": "Egyptian music legend Mohamed Mounir dies at 72",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
-      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
@@ -422,24 +444,46 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "summary": "<p>Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal</p><p>An Eritrean man who sought safety in the United States but was deported to <a href=\"https://www.theguardian.com/world/equatorial-guinea\">Equatorial Guinea</a> has been told he is being ",
+      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "summary": "<p>Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw</p><p>Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a <a href=\"https://www.theguard",
       "paragraphs": [
-        "<p>Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal</p><p>An Eritrean man who sought safety in the United States but was deported to <a href=\"https://www.theguardian.com/world/equatorial-guinea\">Equatorial Guinea</a> has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution.</p><p>A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to <a href=\"https://www.theguardian.com/world/eritrea\">Eritrea</a> on Sunday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation\">Continue reading...</a>"
+        "<p>Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw</p><p>Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining company’s CEO over a <a href=\"https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile\">copper mine spill</a> that has threatened the capital’s drinking water, authorities said.</p><p>The State Defense Council (CDE) “launched a comprehensive legal offensive against Anglo American Sur” and its executives for alleged “environmental crimes” and “malicious submission of incomplete information,” the agency said in a statement.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-23",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "summary": "<p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory</p><p>Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thurs",
+      "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "summary": "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2",
       "paragraphs": [
-        "<p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory</p><p>Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.</p><p>The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\">Continue reading...</a>"
+        "<p>Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide</p><p>A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020.</p><p>Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death.</p> <a href=\"https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death\">Continue reading...</a>"
       ],
-      "date": "2026-12-17",
+      "date": "2026-12-22",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "summary": "<p>Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people</p><p>Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” bei",
+      "paragraphs": [
+        "<p>Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people</p><p>Britain is poised to block Argentina’s bid to join a Pacific trade deal potentially worth billions to its economy in response to the “economic warfare” being waged on the Falkland Islands.</p><p>The use of a British veto over Argentina’s application is being considered by ministers as they seek to force president Javier Milei to back down on recent threats.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands\">Continue reading...</a>"
+      ],
+      "date": "2026-12-22",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+      "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
+      "summary": "<p>Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history</p><p>A former US ambassador who spent decades <a href=\"https://www.theguardian.com/world/2023/dec/10/ego-and-resentment-what-led-former-us-diplomat-to-spy-for-cuba\">working for Cuba ",
+      "paragraphs": [
+        "<p>Victor Manuel Rocha’s 2024 conviction revealed one of the longest-running betrayals in US foreign service history</p><p>A former US ambassador who spent decades <a href=\"https://www.theguardian.com/world/2023/dec/10/ego-and-resentment-what-led-former-us-diplomat-to-spy-for-cuba\">working for Cuba as a spy</a> has agreed to be stripped of his citizenship – while also withdrawing a sworn admission that he began working for the Cuban government before he became an American citizen.</p><p>Victor Manuel Rocha, 76, a former American ambassador to Bolivia, has been serving a 15-year federal prison sentence after admitting in 2024 that he had worked as an agent for Cuba while he was working at the US state department.</p><p><em>The Associated Press contributed reporting</em></p> <a href=\"https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship\">Continue reading...</a>"
+      ],
+      "date": "2026-12-22",
       "real": true
     },
     {
@@ -455,46 +499,24 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "summary": "<p>Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January</p><p>The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season mode",
+      "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+      "summary": "<p>Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence</p><p>Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.</p><p>Jimmy Lai, a UK citizen who founded the pro-de",
       "paragraphs": [
-        "<p>Washington sends hundreds of troops for training amid new sanctions, echoing buildup to raid on Venezuela in January</p><p>The US is beefing up its military posture and escalating its threats against Cuba, sparking fears that Donald Trump could order a surprise attack over the holiday season modelled on the raid in January to topple Venezuela’s Nicolás Maduro.</p><p>The US is sending hundreds of troops including marines to Guantánamo Bay for training exercises, defence officials confirmed last week, positioning forces for what critics fear could be a key defensive mission in case of an operation to topple the island’s communist government.</p> <a href=\"https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump\">Continue reading...</a>"
+        "<p>Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence</p><p>Campaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.</p><p>Jimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "summary": "<p>Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name</p><p>Two local governments in upstate <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a> are challenging what they call the <a href=\"https://www.theguardian.com/us-news/tr",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "title": "Chinese spies thought to have targeted US news site reporting on national security",
+      "summary": "<p>Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools</p><p>Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh co",
       "paragraphs": [
-        "<p>Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name</p><p>Two local governments in upstate <a href=\"https://www.theguardian.com/us-news/new-york\">New York</a> are challenging what they call the <a href=\"https://www.theguardian.com/us-news/trump-administration\">Trump administration</a>’s “petty and unlawful” renaming of Lake Ontario to Lake America.</p><p>Amid an escalating trade war with Canada that he started, Donald Trump <a href=\"https://www.theguardian.com/us-news/2026/aug/27/trump-renames-lake-ontario-america\">signed an executive order</a> in August <a href=\"https://www.whitehouse.gov/presidential-actions/2026/08/honoring-the-american-history-of-the-great-lakes-and-renaming-lake-ontario-as-lake-america-3a36/\">directing</a> the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”. In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order\">Continue reading...</a>"
+        "<p>Investigation by Hewa Network finds link between attack on the Intercept tip line and Chinese hacking tools</p><p>Suspected Chinese spies took control of a confidential tip line for a US news website specialising in national security stories, according to an investigation that has led to fresh concerns about cyber-espionage threats to journalism.</p><p>It emerged in July that an account on the encrypted messaging app Signal intended for use by confidential sources to contact <a href=\"https://theintercept.com/\">the Intercept</a>, a New York outlet, had been hijacked. It meant potentially highly sensitive messages intended for journalists could have been read by unknown recipients.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network\">Continue reading...</a>"
       ],
-      "date": "2026-12-20",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "summary": "<p>And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer?</p><p>Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by",
-      "paragraphs": [
-        "<p>And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer?</p><p>Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a doctor in Alberta. Makis, whose research has been publicly supported by Florida’s surgeon general, Joseph Ladapo, now has an active medical license in Florida and is recommending antiparasitics and industrial bleach for illnesses on social media.</p><p>He made a name for himself online by recommending unproven treatments, like the antiparasitic drug ivermectin, for treating Covid and cancer, and he also blamed Covid vaccines for cancer rates that began rising before the pandemic. Makis recently <a href=\"https://x.com/MakisMedicine/status/2112653353956352251\">recommended</a> that the more than 700,000 people who follow him on X turn to chlorine dioxide, a harmful industrial disinfectant, to help with flu and Covid, and he previously suggested it as a potential treatment for cancer.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida\">Continue reading...</a>"
-      ],
-      "date": "2026-12-20",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "summary": "<p>Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities</p><p>Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers",
-      "paragraphs": [
-        "<p>Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities</p><p>Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region\">particularly powerful El Niño</a>, Ecuador’s president, Daniel Noboa, has said.</p><p>At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.</p> <a href=\"https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino\">Continue reading...</a>"
-      ],
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "real": true
     },
     {
@@ -532,134 +554,112 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-      "summary": "<p>Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader</p><p>Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiratio",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "summary": "<p>Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal </p><p>Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an on",
       "paragraphs": [
-        "<p>Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader</p><p>Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as an inspiration.</p><p>China’s Film Bureau, the regulatory body overseeing its film industry, notified local cinemas on Friday to call off the first screenings of Denis Villeneuve’s latest film, which were scheduled to take place over the weekend, several sources in Beijing told the Hollywood Reporter.</p> <a href=\"https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment\">Continue reading...</a>"
+        "<p>Corporate regulator Asic apologises for disruption to business activities while federal treasury closes foreign investment portal </p><p>Australia’s corporate regulator is one of several government bodies that will shut down online services over the Christmas break as the country reels from an onslaught of cyber-attacks in December.</p><p>It follows the first known incident this year where people’s bank details were accessed in government agency hack, at State Trustees Victoria.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-23",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "<p>Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles\">RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it</",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+      "summary": "<p>Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.thegu",
       "paragraphs": [
-        "<p>Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles\">RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it</a></p></li></ul><p><a href=\"https://www.theguardian.com/us-news/robert-f-kennedy-jr\">Robert F Kennedy Jr</a> traveled to <a href=\"https://www.theguardian.com/world/samoa\">Samoa</a> in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak <a href=\"https://www.theguardian.com/world/2020/jan/23/pacific-nations-prepare-for-coronavirus-arrival-after-devastating-measles-outbreak\">killed 83 people</a> in the Pacific island country, mostly children under the age of five who had not received a vaccine.</p><p>Years later, after <a href=\"https://www.theguardian.com/us-news/donaldtrump\">Donald Trump</a> picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of a vaccination crisis.</p><p><a href=\"https://www.documentcloud.org/documents/29007975-fl-2025-00084-january-2026-initial-production/\">January Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007973-fl-2025-00084-february-2026-production/\">February Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007972-fl-2025-00084-april-2026-production/\">April Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007970-fl-2025-00084-may-2026-production/\">May Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007967-fl-2025-00084-june-2026-production/\">June Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007966-fl-2025-00084-july-2026-production/\">July Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007969-fl-2025-00084-august-2026-production/\">August Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007974-fl-2025-00084-september-2026-production/\">September Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007968-fl-2025-00084-october-2026-production/\">October Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007971-fl-2025-00084-november-2026-production/\">November Foia production</a></p><p><a href=\"https://www.documentcloud.org/documents/29007982-complaint/\">Complaint</a> filed by Reporters Committee on behalf of the AP and Smith</p><p><a href=\"https://www.documentcloud.org/documents/29007981-foia-request/\">Foia request</a> and communications with the US state department</p><p><a href=\"https://www.documentcloud.org/documents/28581231-letter-from-rfk-jr/\">Kennedy’s letter to the Samoan PM</a> (from the August Foia production)</p><p><a href=\"https://www.documentcloud.org/documents/28581232-letter-from-samoan-pm/\">Samoan PM’s reply to Kennedy</a> (from the August Foia production)</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip\">Continue reading...</a>"
+        "<p>Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage.</p><p>The Pharmaceutical Benefits Advisory Committee recommended at its November meeting that MS-2 Step, a combination of mifepristone and misoprostol, be subsidised under the PBS.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised\">Continue reading...</a>"
       ],
-      "date": "2026-12-18",
+      "date": "2026-12-22",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+      "summary": "<p>Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx",
+      "paragraphs": [
+        "<p>Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Substantial rain and a cool change overnight has helped firefighters battling grassfires in regional Victoria after heatwave temperatures and dangerous conditions sparked blazes across the south-east of Australia on Tuesday.</p><p>Two days of extreme temperatures spurred by a pocket of hot air peaked on Tuesday afternoon for South Australia, Victoria and Tasmania, with capitals hitting close to 40C.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather\">Continue reading...</a>"
+      ],
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in SA amid catastrophic bushfire conditions",
-      "summary": "<p>Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a",
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "summary": "<p>Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">",
       "paragraphs": [
-        "<p>Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40s</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Almost 11,000 homes and businesses in South Australia have had their power cut as a precaution as firefighters battle catastrophic bushfire conditions.</p><p>Millions of people in Victoria, South Australia and Tasmania were facing a day of soaring temperatures on Tuesday as the third major heatwave of the summer creates extreme bushfire conditions.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires\">Continue reading...</a>"
+        "<p>Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Emergency bushfire warnings have been issued across parts of Victoria, South Australia and Tasmania as millions of people across the three states faced soaring temperatures amid the third major heatwave of the summer.</p><p>In Tasmania, an operation was launched on Tuesday evening to evacuate more than 170 bushwalkers and staff from a national park, and residents in some Launceston suburbs were told to take shelter.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires\">Continue reading...</a>"
       ],
       "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "summary": "<p>Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardi",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+      "summary": "<p>Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a>",
       "paragraphs": [
-        "<p>Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Sydney Swans players <a href=\"https://www.theguardian.com/sport/2026/oct/01/isaac-heeney-cant-wait-to-resume-afl-career-after-suspension-for-hotel-incident\">Isaac Heeney and Chad Warner</a> have foreshadowed defamation action against two women who accused them of sexual assault and their lawyers in the latest chapter of the Pullman hotel scandal.</p><p>The AFL club confirmed on Monday that Heeney and Warner had issued concern notices after an alleged sexual assault of adult entertainers at the East Melbourne hotel on 17 August.</p> <a href=\"https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb\">Continue reading...</a>"
+        "<p>Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Every politician in Australia’s parliament will be issued with mobile duress alarms registered with triple zero as security is ramped up following the alleged attack on <a href=\"https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb\">Victorian MP Helen Haines</a>.</p><p>Two months after the alleged attack, the government has announced several new security measures for MPs, including mobile duress alarms, after some MPs expressed frustration that changes to security processes have not been updated fast enough, leaving them and their staff feeling vulnerable.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb\">Continue reading...</a>"
       ],
       "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "summary": "<p>Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adju",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+      "summary": "<p>City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges</p><p>A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack.</p><p>A child was amon",
       "paragraphs": [
-        "<p>Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>As Victoria’s 61st parliament opened, the state’s new premier, Jess Wilson, vowed once again to “get straight to work”.</p><p>“Victorians are trusting us get straight to work. They voted for safer communities and to tackle crime and reduce costs this side of Christmas,” she told her party room on Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax\">Continue reading...</a>"
+        "<p>City comes under intensifying strikes that Zelenskyy says are intended to split it in two by destroying its bridges</p><p>A three-hour Russian bombardment on Zaporizhzhia has killed at least six people and injured nine, authorities have said, as Kyiv also came under attack.</p><p>A child was among the injured in the south-eastern city of Zaporizhzhia, which has come under intensified attacks from Moscow this month. It had a prewar population of 700,000 and lies on the Dnipro River close to the frontline.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit\">Continue reading...</a>"
       ],
       "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "summary": "<p>Police allege the boy suffered head injury following incident at Seven Hills home.</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/aust",
+      "link": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "summary": "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission followi",
       "paragraphs": [
-        "<p>Police allege the boy suffered head injury following incident at Seven Hills home.</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>A woman has been charged with domestic violence related murder after the death of a toddler in Sydney’s west.</p><p>Emergency services were called to a home in Seven Hills at about 9.45am on Wednesday 16 December for a welfare check.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb\">Continue reading...</a>"
+        "<ul><li><p>Spanish supreme court upholds February 2025 ruling</p></li><li><p>‘Her freedom to decide on contact was compromised’</p></li></ul><p>Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following the World Cup final in August 2023.</p><p>The former president of the Spanish football federation (RFEF) had appealed against the court ruling in February 2025 in which he was <a href=\"https://www.theguardian.com/world/2025/feb/20/luis-rubiales-verdict-spanish-footballer-jenni-hermoso\">found guilty of sexual assault</a> but acquitted on charges of coercion. That sentence was first upheld in June 2025 when the high court rejected his appeal against the verdict and the prosecution’s appeal for a retrial and was confirmed by the supreme court on Tuesday. In an Instagram post after the supreme court ruling, Hermoso wrote: “After three years I can finally say it and we can all say it, written out in full and in capital letters: IT’S OVER.”</p> <a href=\"https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-      "summary": "<p>Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.c",
+      "link": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "summary": "<p>Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era</p><p>Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have descri",
       "paragraphs": [
-        "<p>Victoria police charge Melbourne identity and his wife as part of broader investigation into alleged criminal activity in state’s construction industry</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Well-known Melbourne identity Mick Gatto has denied any wrongdoing after he and his wife were charged with fraud offences, and claimed the allegations relate to demerit points.</p><p>Gatto, 70, and his wife, Cheryl, 72, were charged as part of a broader police investigation into alleged criminal activity in Victoria’s construction industry.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb\">Continue reading...</a>"
+        "<p>Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era</p><p>Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era.</p><p>Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
-      "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
-      "summary": "<p>European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals</p><p>The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent",
+      "link": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+      "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+      "summary": "<p>Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went</p><p>When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed",
       "paragraphs": [
-        "<p>European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals</p><p>The EU and the UK have agreed to suspend tariffs on each other’s electric vehicle exports in a change to Brexit trading conditions the industry said was desperately needed to prevent Chinese rivals further eating into European markets.</p><p>A blanket 10% tariff on EV imports and exports in each other’s territories was due to come into force on 1 January as part of the original Brexit trade and cooperation agreement in 2020.</p> <a href=\"https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit\">Continue reading...</a>"
+        "<p>Kyrylo and his comrades were prepared to hunker down for up to six weeks. But the time for the relief unit to arrive came and went</p><p>When Kyrylo and three colleagues from Ukraine’s 65th Brigade approached the frontline position near Zaporizhzhia that they had been ordered to hold, he believed they would be in the dugout for a month – perhaps six weeks at most.</p><p>Two metres long by two metres wide, the crude shelter was too small for them to stand up in. The nearest Russian forces were so close that Kyrylo could hear their generator.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
-      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-      "summary": "<p>Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea</p><p>Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+      "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "summary": "<p>Scientists credit cleaner cars for 10-year turnaround but NO<sub>2</sub> levels remain above WHO guidelines in many cities</p><p>Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found.</p><p>NO<sub>2</sub> pollution can com",
       "paragraphs": [
-        "<p>Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea</p><p>Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge.</p><p><a href=\"https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions\">Ukraine targeted the bridge with drones and missiles over the weekend</a>, with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear.</p> <a href=\"https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike\">Continue reading...</a>"
+        "<p>Scientists credit cleaner cars for 10-year turnaround but NO<sub>2</sub> levels remain above WHO guidelines in many cities</p><p>Traffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found.</p><p>NO<sub>2</sub> pollution can come from a wide range of sources, from wood-burning stoves to the industrial burning of fossil fuels. But the <a href=\"https://www.gov.uk/government/statistics/emissions-of-air-pollutants/emissions-of-air-pollutants-in-the-uk-nitrogen-oxides-nox\">leading source</a> is pollution from petrol and diesel vehicles.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
-      "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
-      "summary": "<p>Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16</p><p>EU investigators are due to arrive in Serbia to assist the investigation into last week’s <a href=\"https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosi",
-      "paragraphs": [
-        "<p>Brussels ‘deeply concerned’ at reports that US believes Russian spies were behind explosions that killed at least 16</p><p>EU investigators are due to arrive in Serbia to assist the investigation into last week’s <a href=\"https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area\">deadly explosions at a TNT plant</a>, as Brussels says it is “deeply concerned” at reports that US intelligence believed Russian military spies were behind the blasts.</p><p>Three prosecutors and two experts from Eurojust, the bloc’s criminal justice cooperation agency, would join Serbian organised crime prosecutors leading the investigation on Monday, the country’s chief prosecutor said over the weekend, with the UK and the US also offering assistance.</p> <a href=\"https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts\">Continue reading...</a>"
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
-      "title": "Sicily approves €500-a-month grants for young people who stay on the island",
-      "summary": "<p>Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus</p><p>Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in i",
-      "paragraphs": [
-        "<p>Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus</p><p>Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on the island, as it grapples with a dramatic decline in its population after tens of thousands of young people left in recent years to work or study on the Italian mainland.</p><p>Under the scheme, called the <a href=\"https://www.ilpost.it/2026/12/17/500-euro-sicilia/\">“income to stay”</a>, eligible young Sicilians whose household income is €35,000 or less a year will be able to claim up to €6,000 over 12 months to help cover rent, university fees or vocational training.</p> <a href=\"https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay\">Continue reading...</a>"
-      ],
-      "date": "2026-12-21",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
-      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
-      "summary": "<p>Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned\">How long can organisations keep your",
-      "paragraphs": [
-        "<p>Rail operator warns passengers to be wary of unexpected emails, texts or ​calls, as Spain’s Renfe also reports incident</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned\">How long can organisations keep your data, and should you be concerned?</a></p></li></ul><p>Eurostar has been hit by a cyber-attack days before Christmas, marking the second hack of a big European rail operator in recent weeks.</p><p>The rail company, which runs services connecting the UK, France, Belgium, the Netherlands and Germany, said its systems had detected unauthorised activity.</p> <a href=\"https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe\">Continue reading...</a>"
-      ],
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "real": true
     }
   ]
