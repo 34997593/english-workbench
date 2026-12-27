@@ -1,7 +1,96 @@
 {
-  "updated": "2026-12-26T02:40:30Z",
+  "updated": "2026-12-27T02:01:29Z",
   "count": 60,
   "articles": [
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+      "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+      "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+      "paragraphs": [
+        "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "paragraphs": [
+        "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+      "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+      "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+      "paragraphs": [
+        "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+        "(Image credit: Top from left: Tommy Trenchard for NPR; Viraj Nayar for NPR. Bottom from left: Stuart Tibaweswa for NPR and Tommy Trenchard for NPR.)"
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+      "paragraphs": [
+        "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?"
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "paragraphs": [
+        "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+      "paragraphs": [
+        "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "paragraphs": [
+        "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "paragraphs": [
+        "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
     {
       "source": "NPR",
       "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -25,98 +114,53 @@
       "real": true
     },
     {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-      "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "summary": "",
       "paragraphs": [
-        "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste."
+        ""
       ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-      "paragraphs": [
-        "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "title": "How AI companies can avoid paying their fair share",
-      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-      "paragraphs": [
-        "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
-        "(Image credit: Ted Shaffrey/AP Photo/Ted Shaffrey)"
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
-      "paragraphs": [
-        "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
-      "paragraphs": [
-        "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well."
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
-      "title": "Morning news brief",
-      "summary": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
-      "paragraphs": [
-        "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise."
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-      "title": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-      "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions.",
-      "paragraphs": [
-        "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting Pennsylvania Dutch traditions."
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-      "title": "Woman recalls how she became an organ donor for a child",
-      "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-      "paragraphs": [
-        "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift."
-      ],
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-27",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-27",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+      "summary": "",
+      "paragraphs": [
+        ""
+      ],
+      "date": "2026-12-27",
+      "real": true
+    },
+    {
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
       "summary": "",
       "paragraphs": [
         ""
@@ -126,8 +170,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
       "summary": "",
       "paragraphs": [
         ""
@@ -137,8 +181,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-      "title": "Iranians mark Christmas amid war and economic hardship",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
       "summary": "",
       "paragraphs": [
         ""
@@ -148,8 +192,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
-      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
       "summary": "",
       "paragraphs": [
         ""
@@ -159,8 +203,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "title": "Who are Manchester United’s top five January transfer window targets?",
       "summary": "",
       "paragraphs": [
         ""
@@ -170,8 +214,8 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "title": "Halal butchery in France faces online Islamophobic attacks",
       "summary": "",
       "paragraphs": [
         ""
@@ -181,211 +225,189 @@
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "title": "AI Disaster Deadlines",
+      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "title": "Poland and Finland report new Russian military airspace violations",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
-      "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-      "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
-      "title": "UK homeless remain on streets despite PM’s festive pledge",
+      "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
-      "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "title": "Can the US block China’s access to AI chips?",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-      "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "title": "Peruvians fight on Christmas Day to settle disputes",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
-      "title": "Israeli strikes leave widespread destruction across Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-      "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
       "summary": "",
       "paragraphs": [
         ""
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "summary": "<p>Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration</p><p>On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from ",
       "paragraphs": [
-        ""
+        "<p>Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration</p><p>On a recent Tuesday morning, Sgt Sunday flagged down a private car on the border of the Nigerian states of Rivers and Bayelsa. The police officer was seeking a free ride from the security checkpoint to a nearby market to charge several rechargeable torches he and his colleagues use for duty.</p><p>It was only three days to Christmas and Sunday, who asked that only his first name be used, was worried about providing for his family amid a cost of living crisis in Africa’s third largest economy. “Look at the price of fuel and look at my salary,” he said. “Today is 22 December and we have not been paid salary, even though Christmas is near.”</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu\">Continue reading...</a>"
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-      "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-      "summary": "",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "summary": "<p>Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area</p><p>An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.</p><p>The heavy to",
       "paragraphs": [
-        ""
+        "<p>Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area</p><p>An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash.</p><p>The heavy toll comes amid a <a href=\"https://www.theguardian.com/world/2026/sep/16/al-qaida-and-is-linked-violence-in-africas-sahel-belt-set-to-hit-record-levels-this-year\">resurgence of jihadist attacks</a> in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military\">Continue reading...</a>"
       ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "summary": "",
-      "paragraphs": [
-        ""
-      ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
@@ -423,24 +445,46 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-      "summary": "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the K",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "summary": "<p>Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions</p><p>Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.</p><p>De",
       "paragraphs": [
-        "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.</p><p>At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting\">Continue reading...</a>"
+        "<p>Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions</p><p>Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded.</p><p>Demonstrators directed their grievances not at Havana, but at Washington, protesting against the Trump administration’s immigration restrictions on Cuban nationals.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio\">Continue reading...</a>"
       ],
-      "date": "2026-12-22",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
-      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
-      "summary": "<p>Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres</p><p>The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Mon",
+      "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "summary": "<p>Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean</p><ul><li><p><a href=\"https://guardian.ctdonate.org/\"><strong>Donate to the charity appeal here</strong></a></p><p></p></li></ul><p>Just yards from a gently lapping ocean, ",
       "paragraphs": [
-        "<p>Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres</p><p>The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.</p><p>In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations.</p> <a href=\"https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies\">Continue reading...</a>"
+        "<p>Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean</p><ul><li><p><a href=\"https://guardian.ctdonate.org/\"><strong>Donate to the charity appeal here</strong></a></p><p></p></li></ul><p>Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swamp, leaving him “messed up” and alone in pitch darkness at the mercy of the howling storm.</p><p>Shane, a 37-year-old fisher, was left badly injured. His hip bone was knocked out of place and he now struggles to walk. He is one of many victims of <a href=\"https://www.theguardian.com/world/hurricane-melissa\">Melissa</a>, which demolished parts of Jamaica in October 2025.</p> <a href=\"https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean\">Continue reading...</a>"
       ],
-      "date": "2026-12-21",
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "summary": "<p>El Niño-related weather disasters have caused havoc in Latin America</p><p>At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.</p><p>The climate phenomenon – in which the eastern P",
+      "paragraphs": [
+        "<p>El Niño-related weather disasters have caused havoc in Latin America</p><p>At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.</p><p>The climate phenomenon – in which the eastern Pacific warms every few years – occurs naturally, but this year El Niño is at its strongest in decades and possibly <a href=\"https://www.theguardian.com/environment/2026/sep/21/super-el-nino-temperature-record\">centuries</a>, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru\">Continue reading...</a>"
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "summary": "<p>Christmas Day blaze that injured eight others under investigation by local authorities</p><p>At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.</p><p>The Santa Catarina military fire department said it re",
+      "paragraphs": [
+        "<p>Christmas Day blaze that injured eight others under investigation by local authorities</p><p>At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said.</p><p>The Santa Catarina military fire department said it responded to the Christmas Day fire in the municipality of Porto Belo at 7.24pm local time (2224 GMT), adding the fire was now under control.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil\">Continue reading...</a>"
+      ],
+      "date": "2026-12-26",
       "real": true
     },
     {
@@ -456,46 +500,13 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "summary": "<p>Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced </p><p>Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusu",
+      "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "summary": "<p>Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk</p><p>On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white ",
       "paragraphs": [
-        "<p>Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced </p><p>Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.</p><p>In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.</p> <a href=\"https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods\">Continue reading...</a>"
+        "<p>Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk</p><p>On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on.</p><p>The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline\">Continue reading...</a>"
       ],
-      "date": "2026-12-23",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-      "title": "Six people arrested in Panama over deaths of two American women",
-      "summary": "<p>Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm</p><p>Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence.</p><p>Lyn Bishop and her friend, ",
-      "paragraphs": [
-        "<p>Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm</p><p>Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence.</p><p>Lyn Bishop and her friend, Desiree Wells, were found dead on 14 November at Bishop’s cacao farm. Both women had been shot in the head, authorities said.</p> <a href=\"https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama\">Continue reading...</a>"
-      ],
-      "date": "2026-12-23",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-      "summary": "<p>Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River </p><p>The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water c",
-      "paragraphs": [
-        "<p>Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River </p><p>The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”.</p><p>Claudio Orrego said the people of his city felt “sadness and anger” towards the London-listed mining company after repeated, massive spills of toxic chemicals from the Los Bronces copper mine into the Mapocho River, which flows through the Chilean capital of 8 million people.</p> <a href=\"https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill\">Continue reading...</a>"
-      ],
-      "date": "2026-12-23",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "<p>Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025</p><p>The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug tra",
-      "paragraphs": [
-        "<p>Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025</p><p>The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.</p><p>The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon\">Continue reading...</a>"
-      ],
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "real": true
     },
     {
@@ -544,22 +555,33 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
-      "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
-      "summary": "<p>Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling</p><p>The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+      "summary": "<p>Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"htt",
       "paragraphs": [
-        "<p>Auckland’s Wayne Brown apologises to Anna Fifield and says he will attend anger management counselling</p><p>The mercurial mayor of New Zealand’s largest city has promised to stop drinking at public functions and attend anger management counselling after threatening to kill a journalist who asked about his ties to China.</p><p>Auckland’s mayor, Wayne Brown, sparked condemnation after <a href=\"https://annafifieldnz.substack.com/p/my-encounter-with-auckland-mayor\">unleashing a string of expletives</a> against Anna Fifield at a Christmas event last week.</p> <a href=\"https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist\">Continue reading...</a>"
+        "<p>Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Five Australian retail websites of appliance giant Electrolux are back online and “operating normally” after the company discovered malicious code may have infected its systems for months.</p><p>The company had been <a href=\"https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks\">made aware on Christmas Day</a> that a “potential breach was located” on five of its online portals, including the main e-commerce portals of its most high-profile brands.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack\">Continue reading...</a>"
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "summary": "<p>Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free ap",
+      "paragraphs": [
+        "<p>Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Millions of Australians are bracing for more severe weather this weekend, with meteorologists warning a tropical low in far north Queensland is likely to become the first cyclone of the summer season.</p><p>A cyclone watch was in place from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal, the Bureau of Meteorology said. The developing tropical low was expected to make landfall on Sunday or Monday.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone\">Continue reading...</a>"
+      ],
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "The Guardian",
       "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-      "summary": "<p>Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism</p><p>The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Co",
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+      "summary": "<p>Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or ",
       "paragraphs": [
-        "<p>Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism</p><p>The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism.</p><p>In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb\">Continue reading...</a>"
+        "<p>Move is in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Islamic Revolutionary Guards Corps as a state sponsor of terrorism.</p><p>In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb\">Continue reading...</a>"
       ],
       "date": "2026-12-26",
       "real": true
@@ -588,24 +610,46 @@
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
-      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
-      "summary": "<p>NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+      "summary": "<p>International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream</p><p>A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration poli",
       "paragraphs": [
-        "<p>NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>While millions of Australians gather around the table with their families for Christmas lunch, others are stuck in police station cells, waiting on judges in cyberspace to decide their fates.</p><p>The New South Wales bail division courts are some of the only institutions in Australia that continue operating on Christmas Day.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb\">Continue reading...</a>"
+        "<p>International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream</p><p>A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immigration policy will leave Britain outside the political mainstream in Europe.</p><p>Reforms led by the home secretary, Shabana Mahmood, including a review every 30 months of the right for a refugee to stay in the UK, are said to make the UK an outlier in immigration policy.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity\">Continue reading...</a>"
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "real": true
     },
     {
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "summary": "<p>Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a>",
+      "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "summary": "<p>One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine</p><p>Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christm",
       "paragraphs": [
-        "<p>Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Millions of Australians have endured heavy rain, damaging winds and unseasonably chilly conditions on Christmas Day, amid warnings to stay away from some New South Wales beaches due to dangerous conditions.</p><p>While many on the east coast shivered through a wet – if not white – Christmas morning, in Western Australia the day was likely to bring very hot and dry conditions, leading to extreme fire danger in parts of the state.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather\">Continue reading...</a>"
+        "<p>One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine</p><p>Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a lull in fighting.</p><p>The first ⁠of three ​planned holiday pauses in fighting between Russia and Ukraine ended at 11.01pm local time on Friday, just over an hour ⁠before the mayor of Kyiv reported the strikes.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia\">Continue reading...</a>"
       ],
-      "date": "2026-12-25",
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "summary": "<p>Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art</p><p>In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels,",
+      "paragraphs": [
+        "<p>Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art</p><p>In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but.</p><p>More than two months have passed since Antinori was targeted in the <a href=\"https://www.theguardian.com/world/2026/oct/09/thieves-make-off-with-haul-from-prestigious-italian-winery-marchesi-antinori\">biggest wine heist in Italy’s recent history</a>. The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becoming more daring in their quest to get their hands on a product whose growing value has made it as appealing to criminals as artworks.</p> <a href=\"https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori\">Continue reading...</a>"
+      ],
+      "date": "2026-12-26",
+      "real": true
+    },
+    {
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "summary": "<p>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology </p><p>Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and s",
+      "paragraphs": [
+        "<p>Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology </p><p>Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey.</p><p>The YouGov poll, conducted in December across Denmark, France, Germany, Italy, the UK and the US, reveals a striking transatlantic consensus, with public views of AI largely defined by pessimism and alarm rather than enthusiasm, despite the sharply differing regulatory approaches of Washington and European capitals.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds\">Continue reading...</a>"
+      ],
+      "date": "2026-12-26",
       "real": true
     },
     {
@@ -615,50 +659,6 @@
       "summary": "<p>Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion</p><p>Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise mis",
       "paragraphs": [
         "<p>Alliance’s secretary general says it will ‘continue to strengthen’ security along eastern flank after incursion</p><p>Nato has said it will continue ⁠to ​strengthen its eastern defences after Finland reported that an airspace violation ⁠two days ago was likely ​to ‌have been ‌a Russian cruise missile.</p><p>“While ‌Finland’s air force safely and successfully intercepted the threat, this is yet another dangerous incident resulting from Russia’s ‌war on Ukraine,” Mark Rutte, the military alliance’s secretary general, said on Friday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland\">Continue reading...</a>"
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
-      "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "summary": "<p>First of three truces over holiday period largely holds but Moscow rejects calls for extension</p><p>A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.</p><p>Russia rejected Ukrainian and ",
-      "paragraphs": [
-        "<p>First of three truces over holiday period largely holds but Moscow rejects calls for extension</p><p>A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire.</p><p>Russia rejected Ukrainian and European calls for the truce to be extended.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations\">Continue reading...</a>"
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
-      "summary": "<p>Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’</p><p>Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message.</p>",
-      "paragraphs": [
-        "<p>Pontiff decries civilian suffering in Ukraine, Sudan and Gaza and ‘grave violations of international humanitarian law’</p><p>Pope Leo has lamented the “darkness of wars” while reiterating warnings over the risks associated with artificial intelligence during his traditional Christmas message.</p><p>Leo addressed an estimated 25,000 people gathered in St Peter’s Square amid <a href=\"https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations\">a fragile two-day truce in Ukraine</a>, where he said the civilian victims of Russia’s war on the country were becoming “ever more numerous”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message\">Continue reading...</a>"
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
-      "title": "Italian town votes on granting rights to bees as sentient beings in European first",
-      "summary": "<p>Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global</p><p>An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is s",
-      "paragraphs": [
-        "<p>Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global</p><p>An Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forward in a project that started in the Amazon and is spreading around the world.</p><p>Sant’Angelo Limosano is a small commune in southern Italy, with just a few hundred people. But its radical ordinance will make it the first place on the continent to recognise bees as sentient beings.</p><p>Protection and restoration of natural habitats and nesting sites.</p><p>Creation of flowering ecological corridors connecting urban, agricultural and natural areas.</p><p>Ecological management of municipal green spaces, favouring native plants and extended flowering periods.</p><p>Promotion of biological and environmentally sustainable agricultural practices.</p><p>Installation of bee hotels specifically designed for wild bees.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe\">Continue reading...</a>"
-      ],
-      "date": "2026-12-25",
-      "real": true
-    },
-    {
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "summary": "<p>Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash</p><p><a href=\"https://www.theguardian.com/politics/2026/jun/13/labour-introduce-wealth-tax-case-never-been-stronger\">Calls to tax the rich </a>have grown louder this year, and Euro",
-      "paragraphs": [
-        "<p>Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash</p><p><a href=\"https://www.theguardian.com/politics/2026/jun/13/labour-introduce-wealth-tax-case-never-been-stronger\">Calls to tax the rich </a>have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services.</p><p>Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year.</p> <a href=\"https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni\">Continue reading...</a>"
       ],
       "date": "2026-12-25",
       "real": true
